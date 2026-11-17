@@ -13,11 +13,15 @@
               <br/>
               A plan for lasting habits.
             </h1>
-            <p class="purification-hero-description">
+            <p class="purification-hero-description guide-parents-fs">
               Guide patients through a comprehensive food and supplement program,
               with movement and practical support built in.
             </p>
-            <a href="#signup" class="purification-button">Sign Up</a>
+            <!-- <a href="#signup" class="purification-button">Sign Up</a> -->
+            <div class="form-embed">
+              <!-- Embed form here (iframe or script) -->
+              {{ widget("Start_Your_Program_Form") }}
+            </div>
           </div>
         </div>
       </div>
@@ -66,7 +70,7 @@
 </section>
 <!-- SECTION 3: BUILD THE PLAN -->
 <section class="full-width-screen">
-  <div class="purification-page">
+  <div class="purification-page purification-page--plan">
     <div class="purification-plan">
       <div class="sp-container-wrapper">
         <div class="purification-plan-copy">
@@ -78,7 +82,53 @@
           <p>Explore program kits and available shake options.
           </p>
           <div data-skip-input-widgets="" class="purification-shake-select">
-            <select aria-label="Select your shake option" required data-skip-input-widgets="" data-bound-input-widget="no"><option value="" disabled selected hidden>Select your shake option</option><option value="option-1">Shake Option 1</option><option value="option-2">Shake Option 2</option></select>
+            <input type="checkbox" id="shake-select-check" class="shake-select-check"/>
+            <label for="shake-select-check" aria-hidden="true" class="shake-select-overlay"></label>
+            <label for="shake-select-check" class="shake-select-toggle"><span class="shake-select-label">Select your shake option</span></label>
+            <div tabindex="-1" class="shake-select-menu">
+              <div class="shake-select-col">
+                <div class="shake-select-group">Gastro Fiber
+                </div>
+                <ul>
+                  <li>
+                    <a href="/products/purification-product-kit-gastro-fiber" class="link">SP Complete Unflavored</a>
+                  </li>
+                  <li>
+                    <a href="/products/purification-kit-sp-complete-chocolate-gastro" class="link">SP Complete Chocolate</a>
+                  </li>
+                  <li>
+                    <a href="/products/purification-kit-sp-complete-choc-vanilla-gastro" class="link">SP Complete Choc/Vanilla</a>
+                  </li>
+                  <li>
+                    <a href="/products/purification-kit-sp-complete-vanilla-gastro-fiber" class="link">SP Complete Vanilla</a>
+                  </li>
+                  <li>
+                    <a href="/products/purification-product-kit-df-gastro-fiber" class="link">Dairy-Free Kit</a>
+                  </li>
+                </ul>
+              </div>
+              <div class="shake-select-col">
+                <div class="shake-select-group">Whole Food Fiber
+                </div>
+                <ul>
+                  <li>
+                    <a href="/products/purification-product-kit-whole-food-fiber" class="link">SP Complete Unflavored</a>
+                  </li>
+                  <li>
+                    <a href="/products/purification-kit-sp-complete-chocolate-whole-food" class="link">SP Complete Chocolate</a>
+                  </li>
+                  <li>
+                    <a href="/products/purification-kit-sp-complete-choc-vanilla-wff" class="link">SP Complete Choc/Vanilla</a>
+                  </li>
+                  <li>
+                    <a href="/products/purification-kit-sp-complete-vanilla-whole-food" class="link">SP Complete Vanilla</a>
+                  </li>
+                  <li>
+                    <a href="/products/purification-product-kit-df-whole-food-fiber" class="link">Dairy-Free Kit</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -138,7 +188,7 @@
                 <h4>Gut microbiome
                 </h4>
                 <p>Favorable changes in
-                  <br/>microbiome composition
+                  microbiome composition
                 </p>
               </div>
               <div class="research-item">
@@ -148,11 +198,11 @@
                 <h4>Perceived stress
                 </h4>
                 <p>Reduced self-reported stress
-                  <br/>related to the future
+                  related to the future
                 </p>
               </div>
             </div>
-            <a href="#" class="research-button">Read the Research Summary</a>
+            <a href="/products/purification-program-clinical-science" class="research-button">Read the Research Summary</a>
           </div>
           <div class="research-group">
             <h3>CASE-SERIES FINDINGS
@@ -165,7 +215,7 @@
                 <h4>Body weight
                 </h4>
                 <p>Reductions observed in
-                  <br/>participant body weight
+                  participant body weight
                 </p>
               </div>
               <div class="research-item">
@@ -175,11 +225,11 @@
                 <h4>Lipid measures
                 </h4>
                 <p>Reductions in total cholesterol,
-                  <br/>LDL, and triglycerides
+                  LDL, and triglycerides
                 </p>
               </div>
             </div>
-            <a href="#" class="research-button">Read the Fact Sheet</a>
+            <a href="/products/purification-program-fact-sheet" class="research-button">Read the Fact Sheet</a>
           </div>
         </div>
       </div>
@@ -198,7 +248,7 @@
           </p>
         </div>
         <div class="practice-video">
-          <img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/56790/6aeb19c34c260236166231-detox-video-image-2x.png" alt="21-Day Purification Program in practice"/>
+          <iframe src="https://player.vimeo.com/video/1242525441?" allowfullscreen="allowfullscreen"></iframe>
         </div>
       </div>
     </div>
@@ -219,12 +269,16 @@
             For participants who have already purchased their products through
             a practitioner. Sign up for program resources and support.
           </p>
-          <a href="#" class="purification-button">Sign Up for Support</a>
+          <div class="form-embed">
+            {{ widget("Start_Your_Program_Form") }}
+          </div>
         </div>
       </div>
     </div>
   </div>
 </section>
+<div data-title="Practitioner perspectives on Purification" id="iemj" class="content-block content-placeholder">{{ content_block("Practitioner-perspectives-on-Purification") }}
+</div>
 <!-- SECTION 8: RECIPES -->
 <section class="full-width-screen">
   <div class="purification-page">
@@ -242,7 +296,7 @@
             </h2>
             <p>Recipes and meal inspiration help patients put the food plan into practice.
             </p>
-            <a href="#" class="purification-button">Explore Recipes</a>
+            <a href="/products/meal-plan-recipes-shakes-purification" class="purification-button">Explore Recipes</a>
           </div>
         </div>
       </div>
@@ -263,11 +317,11 @@
             </p>
           </div>
           <div class="tools-list">
-            <a href="#" class="tool-link active"><img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/56792/6aeb1a58ca2f5533422154-downlaod-icon.png" alt=""/><span>Program Guide</span></a>
-            <a href="#" class="tool-link"><img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/56792/6aeb1a58ca2f5533422154-downlaod-icon.png" alt=""/><span>Program Questionnaire</span></a>
-            <a href="#" class="tool-link"><img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/56792/6aeb1a58ca2f5533422154-downlaod-icon.png" alt=""/><span>Shopping List</span></a>
-            <a href="#" class="tool-link"><img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/56792/6aeb1a58ca2f5533422154-downlaod-icon.png" alt=""/><span>Meal &amp; Shake Plan</span></a>
-            <a href="#" class="tool-link"><img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/56792/6aeb1a58ca2f5533422154-downlaod-icon.png" alt=""/><span>Daily Tracking Tool</span></a>
+            <a href="/products/sp-detox-balance-program-guide" class="tool-link active"><img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/56792/6aeb1a58ca2f5533422154-downlaod-icon.png" alt=""/><span>Program Guide</span></a>
+            <a href="/products/toxicity-questionnaire" class="tool-link"><img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/56792/6aeb1a58ca2f5533422154-downlaod-icon.png" alt=""/><span>Program Questionnaire</span></a>
+            <a href="/products/detox-pantry-list" class="tool-link"><img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/56792/6aeb1a58ca2f5533422154-downlaod-icon.png" alt=""/><span>Shopping List</span></a>
+            <a href="/products/meal-plan-recipes-shakes-detox" class="tool-link"><img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/56792/6aeb1a58ca2f5533422154-downlaod-icon.png" alt=""/><span>Meal & Shake Plan</span></a>
+            <a href="/products/detox-28-day-daily-intake-journal" class="tool-link"><img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/56792/6aeb1a58ca2f5533422154-downlaod-icon.png" alt=""/><span>Daily Tracking Tool</span></a>
           </div>
         </div>
       </div>
@@ -285,14 +339,178 @@
             <br class="desktop-break"/>
             that help you move forward with confidence.
           </p>
-          <a href="#" class="purification-button">Explore FAQs</a>
+          <a href="https://www.standardprocess.com/faqs#tabbed-content-item-78-6af1df0d2b66d-tab" class="purification-button">Explore FAQs</a>
         </div>
       </div>
     </div>
   </div>
 </section>
-<style>.purification-page, .purification-page *{
-  box-sizing:border-box;
+<style>.purification-page.purification-page--plan{
+  overflow:visible;
+  position:relative;
+  z-index:5;
+  }
+  .purification-shake-select{
+    position:relative;
+    width:min(100%, 31vw, 500px);
+  }
+  .purification-page .shake-select-toggle{
+    position:relative;
+    display:flex;
+    align-items:center;
+    width:100%;
+    height:clamp(36px, 3.3vw, 51px);
+    margin:0;
+    padding:0 48px 0 clamp(14px, 1.4vw, 21px);
+    border:1px solid #00573f;
+    border-radius:50px;
+    outline:none;
+    background:transparent;
+    color:#a3a3a3;
+    font-size:clamp(12px, 1.05vw, 16px);
+    font-weight:400;
+    line-height:normal;
+    cursor:pointer;
+    user-select:none;
+    -webkit-tap-highlight-color:transparent;
+    transition:background-color .2s ease, box-shadow .2s ease;
+  }
+  .purification-page .shake-select-toggle::after{
+    content:'';
+    position:absolute;
+    top:50%;
+    right:clamp(14px, 1.3vw, 20px);
+    width:clamp(12px, 1vw, 16px);
+    height:clamp(8px, .65vw, 10px);
+    transform:translateY(-50%);
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10' fill='none' stroke='%2300573f' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M1 1.5l7 7 7-7'/></svg>") no-repeat center / contain;
+    transition:transform .25s ease;
+  }
+  .purification-page .shake-select-toggle:hover{
+    background:rgba(151,230,109,.18);
+  }
+  .purification-page .shake-select-check{
+    position:absolute;
+    opacity:0;
+    pointer-events:none;
+  }
+  .purification-page .shake-select-overlay{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:19;
+    margin:0;
+  }
+  .purification-page .shake-select-check:checked~.shake-select-overlay{
+    display:block;
+  }
+  .purification-page .shake-select-check:checked~.shake-select-toggle, .purification-page .shake-select-check:focus-visible~.shake-select-toggle{
+    background:#fff;
+    box-shadow:0 0 0 3px rgba(151,230,109,.55);
+  }
+  .purification-page .shake-select-check:checked~.shake-select-toggle::after{
+    transform:translateY(-50%) rotate(180deg);
+  }
+  .purification-page .shake-select-menu{
+    position:absolute;
+    top:calc(100% + 10px);
+    left:0;
+    z-index:20;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    width:max(100%, 460px);
+    margin:0 !important;
+    padding:clamp(14px, 1.4vw, 20px);
+    background:#fff;
+    border:1px solid #00573f;
+    border-radius:26px;
+    box-shadow:0 22px 48px rgba(0,87,63,.18), 0 4px 12px rgba(0,0,0,.05);
+    outline:none;
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(-8px);
+    transition:opacity .22s ease, transform .22s ease, visibility .22s;
+  }
+  .purification-page .shake-select-check:checked~.shake-select-menu{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+  }
+  .purification-page .shake-select-col{
+    min-width:0;
+    padding:0 clamp(6px, .8vw, 12px);
+  }
+  .purification-page .shake-select-col+.shake-select-col{
+    border-left:1px solid #e3e0d2;
+  }
+  .purification-page .shake-select-group{
+    margin:0 0 8px;
+    padding:2px 14px 10px;
+    color:#00573f;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.09em;
+    text-transform:uppercase;
+    position:relative;
+  }
+  .purification-page .shake-select-group::after{
+    content:'';
+    position:absolute;
+    left:14px;
+    bottom:0;
+    width:28px;
+    height:3px;
+    border-radius:3px;
+    background:#97e66d;
+  }
+  .purification-page .shake-select-menu ul{
+    margin:0 !important;
+    padding:0 !important;
+    list-style:none;
+  }
+  .purification-page .shake-select-menu li{
+    margin:0 0 2px !important;
+    padding:0 !important;
+    list-style:none;
+  }
+  .purification-page .shake-select-menu li::before{
+    display:none !important;
+  }
+  .purification-page .shake-select-menu a{
+    position:relative;
+    display:block;
+    padding:10px 34px 10px 14px;
+    border-radius:50px;
+    color:#00573f !important;
+    font-size:clamp(13px, 1.05vw, 15px);
+    font-weight:500;
+    line-height:1.3;
+    text-decoration:none !important;
+    transition:background-color .18s ease, color .18s ease;
+  }
+  .purification-page .shake-select-menu a::after{
+    content:'';
+    position:absolute;
+    top:50%;
+    right:14px;
+    width:14px;
+    height:14px;
+    transform:translate(-6px, -50%);
+    opacity:0;
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14' fill='none' stroke='%2300573f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M2 7h10M8 3l4 4-4 4'/></svg>") no-repeat center / contain;
+    transition:opacity .18s ease, transform .18s ease;
+  }
+  .purification-page .shake-select-menu a:hover, .purification-page .shake-select-menu a:focus-visible{
+    outline:none;
+    background:#97e66d;
+    font-weight:600;
+  }
+  .purification-page .shake-select-menu a:hover::after, .purification-page .shake-select-menu a:focus-visible::after{
+    opacity:1;
+    transform:translate(0, -50%);
+  }
+  .purification-page, .purification-page *{
+    box-sizing:border-box;
   }
   .purification-page{
     width:100%;
@@ -313,7 +531,8 @@
   .purification-page img{
     max-width:100%;
   }
-  .purification-page .purification-button{
+  .purification-page .purification-button, button.btn.btn--full.hub-spot-contact-us{
+    width:auto;
     display:inline-flex;
     align-items:center;
     justify-content:center;
@@ -329,9 +548,21 @@
     text-decoration:none !important;
     transition:background-color .2s ease;
   }
-  .purification-page .purification-button:hover{
+  .purification-page .purification-button:hover, button.btn.btn--full.hub-spot-contact-us:hover{
     background:#00573f;
     color:#97e66d !important;
+  }
+  .purification-page button.btn.btn--full.hub-spot-contact-us{
+    font-size:0 !important;
+  }
+  .purification-page button.btn.btn--full.hub-spot-contact-us::after{
+    font-size:clamp(12px, 1.1vw, 20px);
+  }
+  .purification-hero button.btn.btn--full.hub-spot-contact-us::after{
+    content:"Sign Up";
+  }
+  .purification-support button.btn.btn--full.hub-spot-contact-us::after{
+    content:"Sign Up for Support";
   }
   .purification-hero{
     display:flex;
@@ -353,7 +584,7 @@
     margin:0 0 clamp(6px, .8vw, 12px) !important;
     color:#97e66d;
     font-size:clamp(13px, 1.55vw, 23px);
-    font-weight:500;
+    font-weight:600;
     letter-spacing:.02em;
   }
   .purification-page .purification-hero-copy h1{
@@ -435,12 +666,14 @@
   .purification-plan-copy{
     position:relative;
     z-index:1;
-    width:min(50%, 640px);
-    padding:30px 0 30px clamp(0px, 5vw, 84px);
+    width:auto;
+    max-width:min(60%, 760px);
+    margin-left:clamp(0px, calc(25vw - 220px), 220px);
+    padding:30px 0;
   }
   .purification-page .purification-plan-copy h2{
     margin:0 0 clamp(10px, 1.4vw, 21px) !important;
-    font-size:clamp(30px, 3.9vw, 61px);
+    font-size:clamp(30px, 3.9vw, 70px);
     line-height:1.1;
   }
   .purification-page .purification-plan-copy p{
@@ -605,7 +838,9 @@
   }
   .research-items{
     display:grid;
+    flex:1 0 auto;
     grid-template-columns:repeat(2, minmax(0, 1fr));
+    align-content:start;
     gap:clamp(8px, 2vw, 32px);
   }
   .research-item{
@@ -686,6 +921,13 @@
     width:100%;
     height:auto;
   }
+  .practice-video iframe{
+    display:block;
+    width:100%;
+    height:auto;
+    aspect-ratio:16 / 9;
+    border:0;
+  }
   .purification-support{
     display:flex;
     align-items:center;
@@ -718,7 +960,7 @@
     line-height:1.45;
   }
   .purification-recipes{
-    padding:clamp(28px, 4vw, 67px) 0;
+    padding:0 0 clamp(28px, 4vw, 67px);
     background:#f2f0e7;
   }
   .recipes-layout{
@@ -739,7 +981,7 @@
   }
   .purification-page .recipes-copy h2{
     margin:0 0 clamp(10px, 1.3vw, 21px) !important;
-    font-size:clamp(28px, 3.5vw, 54px);
+    font-size:clamp(28px, 3.5vw, 70px);
     line-height:1.1;
   }
   .purification-page .recipes-copy p{
@@ -781,6 +1023,8 @@
     display:flex;
     align-items:center;
     gap:clamp(8px, 1vw, 15px);
+    width:100%;
+    max-width:clamp(240px, 22vw, 340px);
     min-height:clamp(28px, 2.9vw, 44px);
     padding:4px clamp(10px, 1.2vw, 19px);
     border-radius:50px;
@@ -825,7 +1069,53 @@
     font-weight:700;
     line-height:1.4;
   }
+  .purification-page p:not(.purification-eyebrow):not(.mp-eyebrow):not(.mp-card-meta):not(.mp-why-title).guide-parents-fs{
+    font-size:26px !important;
+  }
+  .purification-page p:not(.purification-eyebrow):not(.mp-eyebrow):not(.mp-card-meta):not(.mp-why-title){
+    font-size:20px !important;
+  }
+  .purification-page .tool-link{
+    font-size:20px !important;
+  }
+  .purification-page .tool-link img{
+    width:22px !important;
+    height:22px !important;
+  }
+  .purification-page button.btn.btn--full.hub-spot-contact-us>*, .purification-page button.btn.btn--full.hub-spot-contact-us::before{
+    display:none !important;
+  }
+  .purification-page button.btn.btn--full.hub-spot-contact-us{
+    gap:0 !important;
+    text-indent:0 !important;
+    padding-left:clamp(22px, 2.6vw, 42px) !important;
+    padding-right:clamp(22px, 2.6vw, 42px) !important;
+  }
+  .purification-page button.btn.btn--full.hub-spot-contact-us::after{
+    margin:0 !important;
+  }
+  .purification-page .research-button{
+    font-size:20px !important;
+  }
+  @media (max-width: 1151px){
+    .purification-page p:not(.purification-eyebrow):not(.mp-eyebrow):not(.mp-card-meta):not(.mp-why-title){
+      font-size:22px !important;
+    }
+    .purification-page .tool-link{
+      font-size:16px !important;
+    }
+    .purification-page .tool-link img{
+      width:18px !important;
+      height:18px !important;
+    }
+    .purification-page .research-button{
+      font-size:16px !important;
+    }
+  }
   @media (max-width: 1024px){
+    .purification-page .shake-select-menu{
+      width:max(100%, 440px);
+    }
     .purification-hero{
       min-height:420px;
     }
@@ -834,6 +1124,8 @@
     }
     .purification-plan-copy{
       width:55%;
+      max-width:none;
+      margin-left:0;
       padding-left:0;
     }
     .purification-shake-select{
@@ -875,17 +1167,15 @@
       width:100%;
     }
     .purification-plan{
-      align-items:flex-start;
-      min-height:0;
-      padding-bottom:clamp(150px, 40vw, 250px);
-      background-size:auto clamp(150px, 40vw, 250px);
+      align-items:center;
+      min-height:clamp(260px, 50vw, 380px);
     }
     .purification-plan-copy{
-      width:100%;
-      padding:28px 0 12px;
+      width:55%;
+      padding:28px 0;
     }
     .purification-shake-select{
-      width:min(100%, 300px);
+      width:100%;
     }
     .food-story-layout{
       grid-template-columns:1fr;
@@ -959,8 +1249,49 @@
       width:100%;
       max-width:360px;
     }
+    .purification-page p:not(.purification-eyebrow):not(.mp-eyebrow):not(.mp-card-meta):not(.mp-why-title){
+      font-size:16px !important;
+    }
+    .purification-page .tool-link{
+      font-size:15px !important;
+    }
+    .purification-page .research-button{
+      font-size:15px !important;
+    }
+  }
+  @media (max-width: 600px){
+    .purification-shake-select{
+      width:min(100%, 300px);
+    }
+    .purification-plan{
+      background-size:auto 70%;
+    }
+    .purification-page .shake-select-toggle{
+      padding:0 34px 0 12px;
+      font-size:12px;
+    }
+    .purification-page .shake-select-label{
+      overflow:hidden;
+      white-space:nowrap;
+      text-overflow:ellipsis;
+    }
   }
   @media (max-width: 540px){
+    .purification-page .shake-select-menu{
+      width:100%;
+      grid-template-columns:1fr;
+      max-height:min(420px, 60vh);
+      overflow-y:auto;
+    }
+    .purification-page .shake-select-col{
+      padding:0;
+    }
+    .purification-page .shake-select-col+.shake-select-col{
+      border-left:0;
+      border-top:1px solid #e3e0d2;
+      margin-top:10px;
+      padding-top:12px;
+    }
     .purification-hero{
       min-height:290px;
     }
@@ -970,7 +1301,10 @@
     .purification-benefits{
       flex-direction:column;
       align-items:stretch;
-      width:min(100%, 300px);
+      width:min(100%, 400px);
+    }
+    .purification-benefit p br{
+      display:none;
     }
     .purification-benefit{
       flex:0 0 auto;

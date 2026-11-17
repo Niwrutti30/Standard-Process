@@ -1,0 +1,222 @@
+<style>
+.bambu-box-section{width:100%;background-color:#ffffff;padding:60px 0 70px 0;position:relative;box-sizing:border-box;font-family:'Amer-Comp-Regular', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
+.bambu-box-section .bambu-labs-container{max-width:1440px;margin-left:auto;margin-right:auto;padding-left:15px;padding-right:15px;box-sizing:border-box;width:100%;}
+.bambu-box-section .bambu-box-header-wrap{display:flex;flex-direction:column;align-items:flex-start;width:100%;margin-bottom:28px;box-sizing:border-box;}
+.bambu-box-section .bambu-box-pill{display:inline-flex;align-items:center;background-color:#FA4B16;color:#ffffff;font-size:12px;font-weight:600;line-height:1.2;padding:5px 12px;border-radius:4px;letter-spacing:0.01em;box-sizing:border-box;}
+.bambu-box-section .bambu-box-anchor{display:inline-block;color:#1677FF;font-size:13px;font-weight:500;line-height:1.4;margin-top:8px;margin-bottom:8px;text-decoration:none;transition:opacity 0.2s ease;}
+.bambu-box-section .bambu-box-anchor:hover{opacity:0.8;text-decoration:underline;}
+.bambu-box-section .bambu-box-title{font-size:35px!important;font-weight:700;line-height:1.25;color:#000000;margin:0;padding:0;letter-spacing:-0.02em;}
+.bambu-box-section .bambu-box-table{display:flex;flex-direction:column;width:100%;box-sizing:border-box;margin-top:10px;}
+.bambu-box-section .bambu-box-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;width:100%;padding:16px 0;border-bottom:1px solid #ECECEC;box-sizing:border-box;}
+.bambu-box-section .bambu-box-col-name{font-size:16px;font-weight:500;color:#111111;line-height:1.6;box-sizing:border-box;width:50%;font-family:'Amer-Comp-Medium';}
+.bambu-box-section .bambu-box-col-qty{font-size:16px;font-weight:400;color:#767676;line-height:1.6;text-align:left;box-sizing:border-box;width:50%;}
+.bambu-specs-section{width:100%;background-color:#F4F8FC;padding:60px 0 90px 0;position:relative;box-sizing:border-box;font-family:'Amer-Comp-Regular', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
+.bambu-specs-section .bambu-labs-container{max-width:1440px;margin-left:auto;margin-right:auto;padding-left:15px;padding-right:15px;box-sizing:border-box;width:100%;}
+.bambu-specs-section .bambu-specs-header-wrap{display:flex;flex-direction:column;align-items:flex-start;width:100%;margin-bottom:24px;box-sizing:border-box;}
+.bambu-specs-section .bambu-specs-pill{display:inline-flex;align-items:center;background-color:#FA4B16;color:#ffffff;font-size:12px;font-weight:600;line-height:1.2;padding:5px 12px;border-radius:4px;letter-spacing:0.01em;box-sizing:border-box;}
+.bambu-specs-section .bambu-specs-anchor{display:inline-block;color:#1677FF;font-size:13px;font-weight:500;line-height:1.4;margin-top:8px;margin-bottom:8px;text-decoration:none;transition:opacity 0.2s ease;}
+.bambu-specs-section .bambu-specs-anchor:hover{opacity:0.8;text-decoration:underline;}
+.bambu-specs-section .bambu-specs-title{font-size:35px!important;font-weight:700;line-height:1.25;color:#000000;margin:0;padding:0;letter-spacing:-0.02em;}
+.bambu-specs-section .bambu-specs-desc{font-size:14px;font-weight:400;line-height:1.5;color:#666666;margin:8px 0 0 0;padding:0;}
+.bambu-specs-section .bambu-specs-table-wrap{display:flex;flex-direction:column;width:100%;margin-top:24px;box-sizing:border-box;}
+
+/* Category Banner Row */
+.bambu-specs-section .bambu-specs-banner-row{display:flex;flex-wrap:wrap;align-items:center;background-color:#f0f0f2;border-radius:6px;padding:13px 20px;width:100%;box-sizing:border-box;}
+.bambu-specs-section .bambu-specs-banner-title{font-size:14px;font-family: 'Amer-Comp-Bold';color:#111111;line-height:1.4;width:100%;box-sizing:border-box;}
+
+/* Key-Value Specs Row */
+.bambu-specs-section .bambu-specs-data-row{display:flex;flex-wrap:wrap;align-items:center;width:100%;padding:13px 20px;border-bottom:1px solid #E5E9EE;box-sizing:border-box;}
+.bambu-specs-section .bambu-specs-label-cell{width:36%;font-size:14px;font-family: 'Amer-Comp-Bold';color:#111111;line-height:1.4;box-sizing:border-box;}
+.bambu-specs-section .bambu-specs-value-cell{width:64%;font-size:14px;font-weight:400;color:#666666;line-height:1.4;box-sizing:border-box;}
+
+/* Filament Compatibility Banner with Column Headers */
+.bambu-specs-section .bambu-specs-banner-columns{display:flex;flex-wrap:wrap;align-items:center;background-color:#f0f0f2;border-radius:6px;padding:13px 20px;width:100%;box-sizing:border-box;}
+.bambu-specs-section .bambu-specs-filament-label-cell{width:36%;font-size:14px;font-family: 'Amer-Comp-Bold';color:#111111;line-height:1.4;box-sizing:border-box;}
+.bambu-specs-section .bambu-specs-col-header{width:16%;font-size:14px;font-family: 'Amer-Comp-Bold';color:#111111;line-height:1.4;text-align:center;box-sizing:border-box;}
+
+/* Filament Data Rows */
+.bambu-specs-section .bambu-specs-filament-row{display:flex;flex-wrap:wrap;align-items:center;width:100%;padding:13px 20px;border-bottom:1px solid #E5E9EE;box-sizing:border-box;}
+.bambu-specs-section .bambu-specs-filament-name{width:36%;font-size:14px;font-weight:600;color:#111111;line-height:1.4;box-sizing:border-box;}
+.bambu-specs-section .bambu-specs-filament-status{width:16%;font-size:14px;line-height:1.4;text-align:center;box-sizing:border-box;display:flex;align-items:center;justify-content:center;}
+
+/* Status indicator variants */
+.bambu-specs-section .bambu-specs-status-check{color:#555555;font-size:14px;font-weight:500;}
+.bambu-specs-section .bambu-specs-status-cross{color:#666666;font-size:13px;font-weight:500;letter-spacing:0.05em;}
+.bambu-specs-section .bambu-specs-status-notrec{color:#888888;font-size:12px;font-weight:400;line-height:1.25;}
+
+/* Mobile Text Abbreviation Utilities */
+.bambu-specs-section .bambu-specs-short-txt{display:none;}
+.bambu-specs-section .bambu-specs-full-txt{display:inline;}
+
+/* Desktop Large (1200px - 1439px) */
+@media (max-width: 1439px){
+.bambu-box-section .bambu-labs-container,.bambu-specs-section .bambu-labs-container{padding-left:15px;padding-right:15px;}
+}
+
+/* Desktop Medium / Laptop (992px - 1279px) */
+@media (max-width: 1279px){
+.bambu-box-section .bambu-labs-container,.bambu-specs-section .bambu-labs-container{padding-left:15px;padding-right:15px;}
+.bambu-box-section .bambu-box-title,.bambu-specs-section .bambu-specs-title{font-size:33px!important;}
+}
+
+/* Tablet Landscape / Large Mobile (768px - 991px) */
+@media (max-width: 991px){
+.bambu-box-section{padding:50px 0 55px 0;}
+.bambu-specs-section{padding:50px 0 70px 0;}
+.bambu-box-section .bambu-labs-container,.bambu-specs-section .bambu-labs-container{padding-left:15px;padding-right:15px;}
+.bambu-specs-section .bambu-specs-label-cell,.bambu-specs-section .bambu-specs-filament-label-cell,.bambu-specs-section .bambu-specs-filament-name{width:38%;}
+.bambu-specs-section .bambu-specs-value-cell{width:62%;}
+.bambu-specs-section .bambu-specs-col-header,.bambu-specs-section .bambu-specs-filament-status{width:15.5%;}
+.bambu-box-section .bambu-box-title,.bambu-specs-section .bambu-specs-title{font-size:28px!important;}
+}
+
+/* Tablet Portrait / Mobile (up to 767px) - Matches Screenshot 2 Mobile View */
+@media (max-width: 767px){
+.bambu-box-section{padding:36px 0 42px 0;}
+.bambu-specs-section{padding:36px 0 55px 0;}
+.bambu-box-section .bambu-labs-container,.bambu-specs-section .bambu-labs-container{padding-left:15px;padding-right:15px;}
+.bambu-box-section .bambu-box-title,.bambu-specs-section .bambu-specs-title{font-size:26px!important;}
+.bambu-specs-section .bambu-specs-desc{font-size:13px;line-height:1.45;margin-top:6px;}
+.bambu-specs-section .bambu-specs-full-txt{display:none;}
+.bambu-specs-section .bambu-specs-short-txt{display:inline;}
+.bambu-specs-section .bambu-specs-banner-columns,.bambu-specs-section .bambu-specs-banner-row,.bambu-specs-section .bambu-specs-data-row,.bambu-specs-section .bambu-specs-filament-row{padding:11px 12px;}
+.bambu-specs-section .bambu-specs-filament-label-cell{width:38%;font-size:12px;line-height:1.25;}
+.bambu-specs-section .bambu-specs-filament-name{width:38%;font-size:12px;line-height:1.3;}
+.bambu-specs-section .bambu-specs-col-header{width:15.5%;font-size:12px;}
+.bambu-specs-section .bambu-specs-filament-status{width:15.5%;font-size:12px;}
+.bambu-specs-section .bambu-specs-status-notrec{font-size:9px;line-height:1.15;}
+.bambu-specs-section .bambu-specs-label-cell{width:44%;font-size:13px;}
+.bambu-specs-section .bambu-specs-value-cell{width:56%;font-size:13px;}
+.bambu-box-section .bambu-box-col-name,.bambu-box-section .bambu-box-col-qty{font-size:13px;}
+.bambu-specs-section .bambu-specs-banner-spaced{margin-top:6px;}
+}
+
+/* Small Mobile (up to 479px) */
+@media (max-width: 479px){
+.bambu-box-section .bambu-labs-container,.bambu-specs-section .bambu-labs-container{padding-left:16px;padding-right:16px;}
+.bambu-box-section .bambu-box-title,.bambu-specs-section .bambu-specs-title{font-size:24px!important;}
+.bambu-box-section .bambu-box-pill,.bambu-specs-section .bambu-specs-pill{font-size:11px;padding:4px 9px;}
+.bambu-specs-section .bambu-specs-filament-label-cell{font-size:11px;}
+.bambu-specs-section .bambu-specs-filament-name{font-size:11.5px;}
+.bambu-specs-section .bambu-specs-status-notrec{font-size:8.5px;}
+}
+
+/* Extra Small Mobile (up to 390px) */
+@media (max-width: 390px){
+.bambu-box-section .bambu-labs-container,.bambu-specs-section .bambu-labs-container{padding-left:12px;padding-right:12px;}
+.bambu-specs-section .bambu-specs-banner-columns,.bambu-specs-section .bambu-specs-banner-row,.bambu-specs-section .bambu-specs-data-row,.bambu-specs-section .bambu-specs-filament-row{padding:10px 8px;}
+.bambu-specs-section .bambu-specs-filament-name{font-size:11px;}
+}
+
+/* Specifications table: responsive two-column layout */
+.bambu-specs-section .bambu-specs-data-row {
+  display: grid;
+  grid-template-columns: minmax(0, 36%) minmax(0, 64%);
+  column-gap: 0;
+  align-items: center;
+}
+
+.bambu-specs-section .bambu-specs-label-cell,
+.bambu-specs-section .bambu-specs-value-cell {
+  width: auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 767px) {
+  .bambu-specs-section .bambu-specs-data-row {
+    grid-template-columns: minmax(0, 44%) minmax(0, 56%);
+    padding: 11px 12px;
+    row-gap: 4px;
+  }
+
+  .bambu-specs-section .bambu-specs-label-cell,
+  .bambu-specs-section .bambu-specs-value-cell {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+}
+
+@media (max-width: 479px) {
+  .bambu-specs-section .bambu-specs-data-row {
+    grid-template-columns: minmax(0, 46%) minmax(0, 54%);
+    padding: 10px 9px;
+  }
+
+  .bambu-specs-section .bambu-specs-label-cell,
+  .bambu-specs-section .bambu-specs-value-cell {
+    font-size: 12px;
+  }
+}
+
+</style>
+
+  <!-- SECTION 1: WHAT'S IN THE BOX -->
+  <section class="bambu-box-section" id="in-the-box">
+    <div class="bambu-labs-container">
+      
+      <!-- Section Header -->
+      <div class="bambu-box-header-wrap">
+        <h2 class="bambu-box-title">What's in the Box</h2>
+      </div>
+
+      <!-- What's in the Box Items List -->
+      <div class="bambu-box-table">
+        <div class="bambu-box-row">
+          <div class="bambu-box-col-name">Air Filter</div>
+          <div class="bambu-box-col-qty">1</div>
+        </div>
+       
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- SECTION 2: SPECIFICATIONS -->
+  <section class="bambu-specs-section" id="specifications">
+    <div class="bambu-labs-container">
+      
+      <!-- Section Header -->
+      <div class="bambu-specs-header-wrap">
+        <h2 class="bambu-specs-title">Specifications</h2>
+        <p class="bambu-specs-desc">E1 Purifier Air Filter - FDM Composite Filter specifications, as published by Bambu Lab.</p>
+      </div>
+
+      <!-- Specifications Table Content -->
+      <div class="bambu-specs-table-wrap">
+
+        <!-- Category: Compatibility -->
+        <div class="bambu-specs-banner-row">
+          <div class="bambu-specs-banner-title">Compatibility</div>
+        </div>
+        <div class="bambu-specs-data-row">
+          <div class="bambu-specs-label-cell">Bambu Lab E1 Air Purifier</div>
+          <div class="bambu-specs-value-cell">Supported</div>
+        </div>
+
+        <!-- Category: Product Specifications -->
+        <div class="bambu-specs-banner-row bambu-specs-banner-spaced">
+          <div class="bambu-specs-banner-title">Product Specifications</div>
+        </div>
+        <div class="bambu-specs-data-row">
+          <div class="bambu-specs-label-cell">Materials</div>
+          <div class="bambu-specs-value-cell">Plastic</div>
+        </div>
+        <div class="bambu-specs-data-row">
+          <div class="bambu-specs-label-cell">Color</div>
+          <div class="bambu-specs-value-cell">Gray</div>
+        </div>
+        <div class="bambu-specs-data-row">
+          <div class="bambu-specs-label-cell">Packaging Size</div>
+          <div class="bambu-specs-value-cell">223*180*157mm</div>
+        </div>
+        <div class="bambu-specs-data-row">
+          <div class="bambu-specs-label-cell">Packaging Weight</div>
+          <div class="bambu-specs-value-cell">0.911 kg</div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
