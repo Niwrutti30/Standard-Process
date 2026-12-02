@@ -1,0 +1,85 @@
+<div class="custom-webinar-listing eod-filter">
+  <div class="webinar-category-header">
+    <div class="webinar-category-title">
+      <div class="webinar-category-icon">
+        <img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/11683/6ac3aa0faa746738118268-Whole-Systems.png" alt="Whole Systems Logo" id="i2b4"/>
+      </div>
+      <h2>Product Support
+      </h2>
+    </div>
+
+    <!-- TOPIC FILTER: to add a topic, add an option here (value = lowercase, hyphens instead of spaces) and 2 lines in the <style> below. -->
+    <div class="webinar-filter">
+      <label for="webinar-topic-select" class="webinar-filter__label">Filter By Topic</label>
+      <div class="webinar-filter__select-wrap">
+        <select id="webinar-topic-select" class="webinar-filter__select">
+          <option value="all" selected="selected">Please Select</option>
+          <option value="autoimmunity">Autoimmunity</option>
+          <option value="immunity">Immunity</option>
+          <option value="detoxification">Detoxification</option>
+          <option value="immune-system">Immune System</option>
+          <option value="manual-test">Manual Test</option>
+        </select>
+      </div>
+    </div>
+  </div>
+  <!-- CARDS: to add a card, copy one div and set data-category to the matching option value. -->
+  <div class="featured-webinars__grid">
+    <!-- Autoimmunity -->
+    <div data-title="Immunity Test" data-category="autoimmunity" class="content-block content-placeholder">{{ content_block("immunity-test") }}
+    </div>
+    <div data-title="Pain Management test" data-category="autoimmunity" class="content-block content-placeholder">{{ content_block("pain-management-test") }}
+    </div>
+
+    <!-- Immunity -->
+    <div data-title="Cardiometabolic Test" data-category="immunity" class="content-block content-placeholder">{{ content_block("cardiometabolic-test") }}
+    </div>
+    <div data-title="Foundational Health Test" data-category="immunity" class="content-block content-placeholder">{{ content_block("foundational-health-test") }}
+    </div>
+
+    <!-- Detoxification -->
+    <div data-title="Immunity Test" data-category="detoxification" class="content-block content-placeholder">{{ content_block("immunity-test") }}
+    </div>
+    <div data-title="Cardiometabolic Test" data-category="detoxification" class="content-block content-placeholder">{{ content_block("cardiometabolic-test") }}
+    </div>
+
+    <!-- Immune System -->
+    <div data-title="Pain Management test" data-category="immune-system" class="content-block content-placeholder">{{ content_block("pain-management-test") }}
+    </div>
+    <div data-title="Foundational Health Test" data-category="immune-system" class="content-block content-placeholder">{{ content_block("foundational-health-test") }}
+    </div>
+
+    <!-- Manual Test -->
+    <div data-title="Pain Management test" data-category="manual-test" class="content-block content-placeholder">{{ content_block("pain-management-test") }}
+    </div>
+
+    <p class="webinar-empty">No webinars found for this topic yet.</p>
+  </div>
+</div>
+<style>
+/* Per-topic rules (all other styles come from the global CSS).
+   TO ADD A TOPIC: copy one 2-line block and change the name in all 4 places. */
+
+/* Please Select = show ALL webinars (do not change) */
+.eod-filter:has(option[value="all"]:checked) .featured-webinars__grid>.content-block[data-category]{display:block;}
+
+/* Autoimmunity */
+.eod-filter:has(option[value="autoimmunity"]:checked) .content-block[data-category="autoimmunity"]{display:block;}
+.eod-filter:has(option[value="autoimmunity"]:checked):not(:has(.content-block[data-category="autoimmunity"])) .webinar-empty{display:block;}
+
+/* Immunity */
+.eod-filter:has(option[value="immunity"]:checked) .content-block[data-category="immunity"]{display:block;}
+.eod-filter:has(option[value="immunity"]:checked):not(:has(.content-block[data-category="immunity"])) .webinar-empty{display:block;}
+
+/* Detoxification */
+.eod-filter:has(option[value="detoxification"]:checked) .content-block[data-category="detoxification"]{display:block;}
+.eod-filter:has(option[value="detoxification"]:checked):not(:has(.content-block[data-category="detoxification"])) .webinar-empty{display:block;}
+
+/* Immune System */
+.eod-filter:has(option[value="immune-system"]:checked) .content-block[data-category="immune-system"]{display:block;}
+.eod-filter:has(option[value="immune-system"]:checked):not(:has(.content-block[data-category="immune-system"])) .webinar-empty{display:block;}
+
+/* Manual Test */
+.eod-filter:has(option[value="manual-test"]:checked) .content-block[data-category="manual-test"]{display:block;}
+.eod-filter:has(option[value="manual-test"]:checked):not(:has(.content-block[data-category="manual-test"])) .webinar-empty{display:block;}
+</style>

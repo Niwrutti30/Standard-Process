@@ -1,0 +1,310 @@
+<section class="full-width-screen">
+  <div class="cultivate-banner">
+    <!-- Left / top block: leaf image + logo -->
+    <div class="cultivate-left">
+      <div class="cultivate-media" aria-hidden="true">
+        <img src="/media/cache/attachment/filter/wysiwyg_original/4dbc178c2ebed276168fb5a715adf9ec/11371/6ab66a11bfdfe596553800-home-redesign-top-banner.webp" alt=""/>
+      </div>
+      <div class="cultivate-left-inner">
+        <h2 class="cultivate-logo">
+          <img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/12244/6b0559bb702ab810180495-cultivate-logo.png" alt="Cultivate"/>
+        </h2>
+        <p class="cultivate-tagline">A Standard Process CE-accredited<br/> educational experience</p>
+        <a href="/cultivate" class="cultivate-btn cultivate-btn-desktop">Register Now</a>
+      </div>
+    </div>
+
+    <!-- Right / bottom block: event details -->
+    <div class="cultivate-right">
+      <svg class="cultivate-wave" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M0 40C30 40 65 28 100 0V40Z"/>
+      </svg>
+      <p class="cultivate-year">2027</p>
+      <h3 class="cultivate-title font-ivy-presto-headline">From menarche<br/> to menopause</h3>
+      <p class="cultivate-sub"><span class="cultivate-sub-lead">Clinical strategies</span><br/> for lifelong women&rsquo;s health</p>
+      <a href="/cultivate" class="cultivate-btn cultivate-btn-mobile">Register Now</a>
+    </div>
+  </div>
+</section>
+<style>
+  /* ================= DESKTOP (901px +) ================= */
+  .cultivate-banner{
+    /* banner height, and rendered width of the bg image (image ratio ~4.83:1) */
+    --cv-h:clamp(300px, 27vw, 390px);
+    --cv-img:max(100%, calc(var(--cv-h) * 4.83));
+    position:relative;
+    overflow:hidden;
+    width:100%;
+    min-height:var(--cv-h);
+    display:grid;
+    /* image is centred, so its curve always sits at ~50% (top) of the banner
+       and ~50% + 9% of image width at mid-height. Right text starts after that. */
+    grid-template-columns:50% calc(var(--cv-img) * 0.11) 1fr 3%;
+    grid-template-areas:"left . right .";
+    background:#9FEA6E;
+  }
+  .cultivate-left{
+    grid-area:left;
+  }
+  .cultivate-banner *{
+    box-sizing:border-box;
+  }
+  /* Background image (leaf + green curve), centred, no extra zoom */
+  .cultivate-media{
+    position:absolute;
+    inset:0;
+    z-index:0;
+    overflow:hidden;
+  }
+  .cultivate-media img{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    max-width:none;
+    height:100%;
+    object-fit:cover;
+    object-position:center center;
+    display:block;
+  }
+  .cultivate-left-inner{
+    position:relative;
+    z-index:2;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:30px 4% 36px 5%;
+  }
+  .cultivate-logo{
+    margin:0 0 clamp(12px, 1.3vw, 20px) !important;
+    line-height:0;
+  }
+  .cultivate-logo img{
+    display:block;
+    width:clamp(260px, 36vw, 580px);
+    max-width:100%;
+    height:auto;
+  }
+  .cultivate-tagline{
+    margin:0 0 clamp(18px, 1.9vw, 28px) !important;
+    color:#A0E870;
+    font-size:clamp(15px, 1.45vw, 22px);
+    font-weight:600;
+    line-height:1.35;
+  }
+  .cultivate-banner a.cultivate-btn{
+    display:inline-block;
+    padding:clamp(9px, 0.85vw, 12px) clamp(32px, 4.2vw, 64px);
+    border-radius:50px;
+    background:#A0E870;
+    color:#00573D;
+    font-size:clamp(15px, 1.25vw, 18px);
+    font-weight:700;
+    line-height:1.3;
+    text-decoration:none;
+    transition:background 0.2s ease, color 0.2s ease;
+  }
+  .cultivate-banner a.cultivate-btn:hover,
+  .cultivate-banner a.cultivate-btn:focus-visible{
+    background:#fff;
+    color:#00573D;
+  }
+  .cultivate-btn-mobile,
+  .cultivate-wave{
+    display:none !important;
+  }
+  .cultivate-right{
+    grid-area:right;
+    position:relative;
+    z-index:2;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px 0;
+    color:#00573D;
+  }
+  .cultivate-year{
+    margin:0 0 clamp(2px, 0.4vw, 6px) !important;
+    color:#00573D;
+    font-size:clamp(24px, 2.4vw, 34px);
+    font-weight:700;
+    line-height:1.2;
+  }
+  .cultivate-title{
+    margin:0 0 clamp(12px, 1.4vw, 20px) !important;
+    color:#00573D;
+    font-size:clamp(32px, 3.4vw, 50px);
+    font-weight:400;
+    line-height:1.05;
+    letter-spacing:-0.5px;
+  }
+  .cultivate-sub{
+    margin:0 !important;
+    color:#00573D;
+    font-size:clamp(13px, 1.2vw, 17px);
+    font-weight:600;
+    line-height:1.35;
+  }
+  .cultivate-sub-lead{
+    font-size:clamp(16px, 1.5vw, 21px);
+    font-weight:700;
+  }
+
+  /* ================= TABLET + MOBILE (900px and below) =================
+     Two stacked blocks: leaf image with logo on top,
+     green panel with event details + CTA below, joined by a curved wave. */
+  @media (max-width:900px){
+    .cultivate-banner{
+      display:block;
+      min-height:0;
+      background:#A0E870;
+    }
+    .cultivate-btn-desktop{
+      display:none !important;
+    }
+    .cultivate-left{
+      position:relative;
+      overflow:hidden;
+    }
+    /* Show only the leaf half of the image in the top block */
+    .cultivate-media img{
+      width:200%;
+      object-position:left center;
+    }
+    .cultivate-media::after{
+      content:'';
+      position:absolute;
+      inset:0;
+      background:linear-gradient(180deg, rgba(0,35,24,0.15) 0%, rgba(0,35,24,0.45) 100%);
+    }
+    .cultivate-left-inner{
+      padding:44px 24px 72px;
+    }
+    .cultivate-logo{
+      margin-bottom:14px !important;
+    }
+    .cultivate-logo img{
+      width:min(420px, 72vw);
+    }
+    .cultivate-tagline{
+      margin:0 !important;
+      font-size:18px;
+    }
+    .cultivate-right{
+      padding:6px 24px 40px;
+      background:#A0E870;
+    }
+    .cultivate-wave{
+      display:block !important;
+      position:absolute;
+      left:0;
+      bottom:calc(100% - 1px);
+      width:100%;
+      height:48px;
+      fill:#A0E870;
+    }
+    .cultivate-year{
+      margin-bottom:2px !important;
+      font-size:26px;
+    }
+    .cultivate-title{
+      margin-bottom:12px !important;
+      font-size:40px;
+    }
+    .cultivate-sub{
+      font-size:16px;
+    }
+    .cultivate-sub-lead{
+      font-size:19px;
+    }
+    .cultivate-btn-mobile{
+      display:inline-block !important;
+      margin-top:22px;
+    }
+    .cultivate-banner a.cultivate-btn-mobile{
+      padding:12px 48px;
+      background:#00573D;
+      color:#A0E870;
+      font-size:16px;
+    }
+    .cultivate-banner a.cultivate-btn-mobile:hover,
+    .cultivate-banner a.cultivate-btn-mobile:focus-visible{
+      background:#003D2A;
+      color:#fff;
+    }
+  }
+
+  @media (max-width:600px){
+    .cultivate-left-inner{
+      padding:34px 20px 60px;
+    }
+    .cultivate-logo{
+      margin-bottom:10px !important;
+    }
+    .cultivate-logo img{
+      width:min(300px, 78vw);
+    }
+    .cultivate-tagline{
+      font-size:15px;
+    }
+    .cultivate-wave{
+      height:36px;
+    }
+    .cultivate-right{
+      padding:4px 20px 32px;
+    }
+    .cultivate-year{
+      font-size:22px;
+    }
+    .cultivate-title{
+      font-size:32px;
+      margin-bottom:10px !important;
+    }
+    .cultivate-sub{
+      font-size:14px;
+    }
+    .cultivate-sub-lead{
+      font-size:17px;
+    }
+    .cultivate-btn-mobile{
+      margin-top:18px;
+    }
+    .cultivate-banner a.cultivate-btn-mobile{
+      padding:11px 40px;
+      font-size:15px;
+    }
+  }
+
+  @media (max-width:400px){
+    .cultivate-left-inner{
+      padding:28px 16px 52px;
+    }
+    .cultivate-tagline{
+      font-size:14px;
+    }
+    .cultivate-wave{
+      height:30px;
+    }
+    .cultivate-right{
+      padding:2px 16px 28px;
+    }
+    .cultivate-year{
+      font-size:20px;
+    }
+    .cultivate-title{
+      font-size:28px;
+    }
+    .cultivate-banner a.cultivate-btn-mobile{
+      display:block !important;
+      width:100%;
+      max-width:280px;
+      margin:18px auto 0;
+      padding:11px 20px;
+    }
+  }
+</style>

@@ -1,0 +1,1488 @@
+<style>
+    *,*::before,*::after{box-sizing:border-box;}
+    html,body{margin:0;padding:0;overflow-x:hidden;}
+    body{background:#ffffff;color:#1a1a1a;font-family:'Amer-Comp-Regular';font-weight:400;font-size:16px;line-height:normal;font-synthesis:none;-webkit-font-smoothing:antialiased;}
+    img{display:block;max-width:100%;}
+    h2,h3,p,ol{margin:0;}
+    .h3c-container{width:100%;max-width:1440px;margin:0 auto;padding:0 50px;}
+    .h3c-section-head{display:flex;flex-direction:column;align-items:flex-start;gap:8px;}
+    .h3c-section-eyebrow{font-family:'Amer-Comp-Medium', 'Inter', Arial, sans-serif;font-weight:600;font-size:12px;color:#1871ff;}
+    .h3c-section-title{font-family:'Amer-Comp-Bold';font-weight:800;font-size:35px!important;color:#1a1a1a;}
+    .h3c-section-intro{font-size:16px;color:#6b6b6b;}
+    .h3c-video-section{width:100%;max-width:1440px;margin:0 auto;}
+    .h3c-video-frame{position:relative;width:100%;aspect-ratio:16 / 9;background:#1f2428;overflow:hidden;}
+    .h3c-video-frame iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;}
+    .h3c-intro-banner{background-color:#20262b;background-image:url('/media/catalog/products/bambu-lab-h3c-combo21-labs.jpg');background-position:center;background-size:cover;background-repeat:no-repeat;}
+    .h3c-intro-banner-inner{display:flex;align-items:center;gap:56px;padding-top:72px;padding-bottom:72px;}
+    .h3c-intro-banner-copy{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:14px;}
+    .h3c-intro-banner-title{font-family:'Amer-Comp-Bold';font-weight:800;font-size:35px!important;color:#fff7f7;}
+    .h3c-intro-banner-text{font-size:16px;line-height:1.5;color:#fff2f2;}
+    .h3c-intro-banner-visual{flex:0 1 620px;height:400px;border-radius:8px;}
+    .h3c-key-features{background:#ffffff;padding:72px 0;}
+    .h3c-key-features-inner{display:flex;flex-direction:column;gap:36px;}
+    .h3c-stats-row{display:flex;align-items:flex-start;gap:20px;}
+    .h3c-stat-item{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:6px;padding:28px 24px;border-right:1px solid #dedede;white-space:nowrap;}
+    .h3c-stat-item--fixed{flex:0 0 330px;}
+    .h3c-stat-item:last-child{border-right:0;}
+    .h3c-stat-value{font-family:'Amer-Comp-Bold';font-weight:800;font-size:28px;color:#1871ff;}
+    .h3c-stat-label{font-size:16px;color:#6b6b6b;}
+
+    .h3c-feature-list{display:flex;flex-direction:column;gap:33px;padding-bottom:33px;}
+    .h3c-feature-row{display:flex;align-items:center;gap:56px;background:#ffffff;}
+    .h3c-feature-media{position:relative;flex:0 0 620px;height:400px;border-radius:8px;overflow:hidden;background:#000000;}
+    .h3c-feature-media--light{background:#ffffff;}
+    .h3c-feature-media>img:first-child{width:100%;height:100%;object-fit:cover;}
+    .h3c-feature-media--contain>img:first-child{object-fit:contain;}
+    .h3c-feature-media iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;}
+    .h3c-media-dots{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);width:auto;height:22px;}
+    .h3c-feature-copy{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:14px;}
+    .h3c-feature-title{font-family:'Amer-Comp-Bold';font-weight:800;font-size:28px!important;color:#1a1a1a;}
+    .h3c-feature-text{display:flex;flex-direction:column;gap:24px;font-size:16px;line-height:1.5;color:#6b6b6b;}
+
+    .h3c-feature-cards{display:flex;flex-direction:column;align-items:center;gap:4px;padding-bottom:48px;}
+    .h3c-feature-cards-track{display:flex;align-items:center;gap:24px;width:100%;}
+    .h3c-feature-card{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:12px;border:1px solid #dedede;border-radius:8px;overflow:hidden;background:#ffffff;}
+    .h3c-feature-card-media{position:relative;height:326px;overflow:hidden;}
+    .h3c-feature-card-media>img:first-child{width:100%;height:100%;object-fit:cover;}
+    .h3c-feature-card-body{display:flex;flex-direction:column;gap:8px;padding:0 20px 20px;}
+    .h3c-feature-card-title{font-family:'Amer-Comp-Bold', 'Inter', Arial, sans-serif;font-weight:700;font-size:17px;color:#1a1a1a;}
+    .h3c-feature-card-subtitle{font-size:14px;color:#6b6b6b;}
+    .h3c-page-indicator{display:flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:8px 12px;}
+    .h3c-page-indicator-dot{width:8px;height:8px;padding:0;border:0;border-radius:50px;background:rgba(60, 60, 67, 0.3);}
+    .h3c-page-indicator-dot--active,.h3c-page-indicator-dot.is-active{background:#1871ff;}
+
+    .h3c-ams-showcase{display:flex;flex-direction:column;align-items:center;gap:36px;text-align:center;}
+    .h3c-ams-head{display:flex;flex-direction:column;align-items:center;gap:6px;width:100%;}
+    .h3c-ams-intro{width:100%;max-width:620px;}
+    .h3c-ams-media{position:relative;width:100%;max-width:620px;height:400px;border-radius:8px;overflow:hidden;background:#000000;}
+    .h3c-ams-media--short{height:285px;}
+    .h3c-ams-media iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;}
+    .h3c-ams-detail{display:flex;flex-direction:column;align-items:center;gap:24px;width:100%;}
+    .h3c-ams-detail-copy{display:flex;flex-direction:column;gap:6px;width:100%;max-width:494px;color:#6b6b6b;}
+    .h3c-ams-detail-list{padding:0;list-style-position:inside;font-family:'Amer-Comp-Bold', 'Inter', Arial, sans-serif;font-weight:700;font-size:18px;line-height:1.5;}
+
+    .h3c-footnotes{display:flex;flex-direction:column;gap:8px;padding:32px 80px;color:#6b7380;}
+    .h3c-footnotes-heading{font-family:'Amer-Comp-Bold', 'Inter', Arial, sans-serif;font-weight:700;font-size:13px;}
+    .h3c-footnotes-item{font-size:13px;font-family:'Amer-Comp-Regular';line-height:21px;}
+    .h3c-showcase{background:rgba(24, 113, 255, 0.06);padding:72px 0;}
+    .h3c-showcase-inner{display:flex;flex-direction:column;gap:36px;}
+    .h3c-showcase-tiles{display:flex;flex-wrap:wrap;align-items:flex-start;gap:32px 20px;}
+    .h3c-showcase-tile{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:10px;}
+    .h3c-showcase-tile-image{width:100%;height:240px;object-fit:cover;border-radius:8px;}
+    .h3c-showcase-tile-body{display:flex;flex-direction:column;gap:6px;}
+    .h3c-showcase-tile-title{font-family:'Amer-Comp-Bold', 'Inter', Arial, sans-serif;font-weight:700;font-size:18px;color:#1a1a1a;}
+    .h3c-showcase-tile-text{font-size:16px;line-height:1.4;color:#6b6b6b;}
+    .h3c-box-contents{background:#ffffff;padding:72px 0;}
+    .h3c-box-contents-inner{display:flex;flex-direction:column;gap:24px;}
+    .h3c-box-contents-title{font-family:'Amer-Comp-Bold';font-weight:800;font-size:22px;color:#1a1a1a;}
+    .h3c-box-table{display:flex;flex-direction:column;border-radius:8px;overflow:hidden;}
+    .h3c-box-row{display:flex;align-items:stretch;border-bottom:1px solid #dedede;}
+    .h3c-box-item,.h3c-box-qty{flex:1 1 0;min-width:0;padding:16px 8px 16px 24px;font-size:16px;}
+    .h3c-box-item{font-family:'Amer-Comp-Medium', 'Inter', Arial, sans-serif;font-weight:600;color:#1a1a1a;}
+    .h3c-box-qty{color:#6b6b6b;}
+    .h3c-materials{background:rgba(24, 113, 255, 0.06);padding:72px 0;}
+    .h3c-materials-inner{display:flex;flex-direction:column;gap:36px;}
+    .h3c-material-cards{display:flex;flex-wrap:wrap;align-items:stretch;gap:20px;}
+    .h3c-material-card{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:20px;background:#ffffff;border-radius:8px;}
+    .h3c-material-card-image{width:100%;height:200px;object-fit:contain;border-radius:8px;}
+    .h3c-material-card-name{font-family:'Amer-Comp-Bold', 'Inter', Arial, sans-serif;font-weight:700;font-size:18px;color:#1a1a1a;}
+    .h3c-material-card-use{font-size:16px;color:#6b6b6b;}
+    .h3c-material-card-price{font-family:'Amer-Comp-Medium', 'Inter', Arial, sans-serif;font-weight:500;font-size:20px;color:#1871ff;}
+    .h3c-material-card-button{display:flex;align-items:center;justify-content:center;width:100%;height:44px;margin-top:auto;padding:12px 0;background:#1871ff;border-radius:4px;font-family:'Amer-Comp-Medium', 'Inter', Arial, sans-serif;font-weight:500;font-size:14px;letter-spacing:0.3px;text-transform:uppercase;text-align:center;color:#ffffff;text-decoration:none;transition:background-color 0.2s ease;}
+    .h3c-material-card-button:hover,.h3c-material-card-button:focus{background:#0f5fe0;}
+
+    .h3c-specs{background:rgba(24, 113, 255, 0.06);padding:72px 0;}
+    .h3c-specs-inner{display:flex;flex-direction:column;gap:36px;}
+    .h3c-specs-table{display:flex;flex-direction:column;background:#ffffff;border-radius:8px;overflow:hidden;}
+    .h3c-specs-row{display:flex;align-items:stretch;border-bottom:1px solid #dedede;}
+    .h3c-specs-row--group{background:#f0f0f2;}
+    .h3c-specs-label{flex:0 0 360px;padding:16px 8px 16px 24px;font-family:'Amer-Comp-Medium', 'Inter', Arial, sans-serif;font-weight:600;font-size:16px;color:#1a1a1a;overflow-wrap:break-word;}
+    .h3c-specs-value{flex:1 1 0;min-width:0;padding:16px 24px;font-size:16px;color:#6b6b6b;overflow-wrap:break-word;}
+    .h3c-faq{background:#ffffff;padding:72px 0;}
+    .h3c-faq-inner{display:flex;flex-direction:column;gap:36px;}
+    .h3c-faq-list{display:flex;flex-direction:column;gap:12px;}
+    .h3c-faq-item{padding:20px 24px;border-bottom:1px solid #dedede;}
+    .h3c-faq-question{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;list-style:none;font-family:'Amer-Comp-Bold', 'Inter', Arial, sans-serif;font-weight:700;font-size:18px;color:#1a1a1a;}
+    .h3c-faq-question::-webkit-details-marker{display:none;}
+    .h3c-faq-question::marker{content:'';}
+    .h3c-faq-icon{flex:0 0 auto;font-family:'Amer-Comp-Bold', 'Inter', Arial, sans-serif;font-weight:700;font-size:22px;color:#1871ff;}
+    .h3c-faq-icon::after{content:'+';}
+    .h3c-faq-item[open] .h3c-faq-icon::after{content:'\2013';}
+    .h3c-faq-answer{display:flex;flex-direction:column;gap:24px;padding-top:12px;font-size:16px;line-height:1.5;color:#6b6b6b;}
+
+    .bambu-showcase-sec{background-color:#ffffff;border-radius:0 0 48px 48px;padding:12px 0 68px;position:relative;z-index:2;}
+    .bambu-showcase-sec .bambu-showcase-container{max-width:1440px;padding:0 45px;margin:0 auto;}
+    .bambu-showcase-sec .bambu-showcase-header{display:flex;flex-wrap:wrap;justify-content:space-between;padding:0 21px 0 12px;margin:0 0 48px 0;align-items:center;}
+    .bambu-showcase-sec .bambu-showcase-heading{width:35%;font-size:41px!important;font-weight:700;line-height:1.22;letter-spacing:-0.015em;color:#1d1d1f;margin:0;}
+    .bambu-showcase-sec .bambu-showcase-desc{width:63%;font-size:18px;font-weight:400;line-height:27px;color:#000000;margin:4px 0 0 0;font-family:'Amer-Comp-Regular';}
+    .bambu-showcase-sec .bambu-showcase-grid{display:flex;flex-wrap:wrap;justify-content:space-between;margin:0 0 22px 0;}
+    .bambu-showcase-sec .bambu-showcase-card{width:calc(50% - 12px);border-radius:40px;overflow:hidden;position:relative;height:100%;background-color:#1c1c1e;}
+    .bambu-showcase-sec .bambu-showcase-img{width:100%;max-width:100%;height:100%;object-fit:cover;display:block;}
+    .bambu-showcase-sec .bambu-showcase-overlay{position:absolute;bottom:0;left:0;width:100%;padding:28px 26px 20px;background:linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.72) 100%);}
+    .bambu-showcase-sec .bambu-showcase-card-title{font-size:18px;font-weight:700;line-height:1.3;color:#ffffff;margin:0 0 6px 0;font-family:'Amer-Comp-Bold';display:none;}
+    .bambu-showcase-sec .bambu-showcase-card-author{font-size:13px;font-weight:400;line-height:1.3;color:rgba(255, 255, 255, 0.75);margin:0;display:none;}
+    .bambu-showcase-sec .bambu-showcase-dots{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;margin:0 0 42px 0;}
+    .bambu-showcase-sec .bambu-showcase-dot{width:6px;height:6px;border-radius:50%;background-color:#d2d2d7;border:none;padding:0;margin:0 4px;cursor:pointer;transition:transform 0.15s ease, opacity 0.15s ease, background-color 0.15s ease;}
+    .bambu-showcase-sec .bambu-showcase-dot-active{background-color:#1d1d1f;transform:scale(1.15);}
+    .bambu-showcase-sec .bambu-showcase-notes{padding:0 36px;}
+    .bambu-showcase-sec .bambu-showcase-notes-title{font-size:13px;font-weight:700;line-height:1.4;color:#1d1d1f;margin:0 0 6px 0;font-family:'Amer-Comp-Bold';}
+    .bambu-showcase-sec .bambu-showcase-notes-list{display:flex;flex-wrap:wrap;flex-direction:column;margin:0;padding:0;}
+    .bambu-showcase-sec .bambu-showcase-note-item{font-size:13px;font-weight:400;line-height:1.65;color:#000000;margin:0 0 3px;}
+    .bambu-showcase-sec .bambu-showcase-sup{font-size:12px;vertical-align:super;margin-right:9px;display:inline-block;position:relative;top:5px;}
+    .tpu75a-key-features{padding-top:72px;padding-bottom:72px;}
+    .tpu75a-feature-list{display:flex;flex-direction:column;gap:36px;margin-top:36px;padding-bottom:100px;}
+    .tpu75a-feature-row{display:flex;align-items:center;gap:56px;}
+    .tpu75a-feature-media{position:relative;flex:0 0 620px;width:620px;height:400px;border-radius:8px;overflow:hidden;}
+    .tpu75a-feature-media-img{width:100%;height:100%;max-width:none;object-fit:cover;border-radius:8px;}
+    .tpu75a-feature-media-img-contain{object-fit:contain;}
+
+    .tpu75a-feature-slider{position:relative;width:100%;height:100%;overflow:hidden;border-radius:8px;}
+    .tpu75a-slider-radio{position:absolute;width:1px;height:1px;margin:0;opacity:0;pointer-events:none;}
+    .tpu75a-slider-track{display:flex;width:200%;height:100%;transition:transform 0.4s ease;}
+    .tpu75a-slider-slide{flex:0 0 50%;width:50%;height:100%;}
+    .tpu75a-slider-radio:nth-of-type(2).is-active~.tpu75a-slider-track{transform:translateX(-50%);}
+    .tpu75a-slider-dots{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;width:46px;height:22px;padding:0 10px;border-radius:11px;background:rgba(0, 0, 0, 0.35);}
+    .tpu75a-slider-dot{display:block;flex:0 0 auto;width:8px;height:8px;border-radius:50%;background:rgba(255, 255, 255, 0.55);cursor:pointer;transition:width 0.2s ease, height 0.2s ease, background 0.2s ease;padding: 3px;}
+    .tpu75a-slider-dot:hover{background:#ffffff;}
+    .tpu75a-slider-radio:nth-of-type(1).is-active~.tpu75a-slider-dots .tpu75a-slider-dot:nth-child(1),.tpu75a-slider-radio:nth-of-type(2).is-active~.tpu75a-slider-dots .tpu75a-slider-dot:nth-child(2){width:10px;height:10px;background:#ffffff;}
+    .tpu75a-slider-radio:nth-of-type(1):focus-visible~.tpu75a-slider-dots .tpu75a-slider-dot:nth-child(1),.tpu75a-slider-radio:nth-of-type(2):focus-visible~.tpu75a-slider-dots .tpu75a-slider-dot:nth-child(2){outline:2px solid #ffffff;outline-offset:2px;}
+    .tpu75a-visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+    .tpu75a-feature-copy{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:14px;}
+    .tpu75a-feature-title{font-family:'Amer-Comp-Bold', 'Archivo', Arial, sans-serif;font-weight:800;font-size:28px;color:#1a1a1a;}
+    .tpu75a-feature-text{font-size:16px;line-height:1.5;color:#6b6b6b;}
+    .tpu75a-feature-text+.tpu75a-feature-text{margin-top:24px;}
+    .tpu75a-feature-copy-body{display:flex;flex-direction:column;}
+    img.dots{display: none !important;}
+    .videosplay{position: absolute;left: 50%;top: 50%;width: 120px;height: 120px;transform: translate(-50%,-50%);opacity: 1;transition: opacity .2s ease;}
+    .h3c-ams-media .tpu75a-slider-dots{width: 100%;max-width: 57px;}
+
+    .feature-row{display:flex;flex-direction:column;gap:32px;align-items:center;width:100%;max-width:1200px;margin:0 auto;}
+    @media (min-width: 900px){
+        .feature-row{flex-direction:row;gap:48px;align-items:center;}
+    }
+    .feature-media{flex:1 1 0;width:100%;min-width:0;display:flex;justify-content:center;}
+    .feature-copy{flex:1 1 0;width:100%;min-width:0;display:flex;flex-direction:column;gap:16px;}
+    .feature-title{font-family:system-ui, -apple-system, sans-serif;font-weight:800;font-size:clamp(24px, 3.5vw, 32px);line-height:1.25;color:#111827;}
+    .feature-text{font-family:system-ui, -apple-system, sans-serif;font-size:15px;line-height:1.6;color:#4b5563;}
+    .feature-text p+p{margin-top:12px;}
+
+    .pure-slider{position:relative;width:100%;max-width:600px;height:375px;aspect-ratio:600 / 375;overflow:hidden;border-radius:12px;background-color:#0f172a;user-select:none;margin:0 auto;}
+    @media (max-width: 640px){
+        .pure-slider{height:auto;}
+    }
+    .slider-radio{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0, 0, 0, 0);border:0;opacity:0;pointer-events:none;}
+    .slider-track{display:flex;width:100%;height:100%;transition:transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);will-change:transform;}
+    .slider-slide{flex:0 0 100%;width:100%;height:100%;position:relative;display:flex;align-items:center;justify-content:center;}
+    .slider-slide figure{margin:0;padding:0;width:100%;height:100%;max-width:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+
+    .slider-slide .slider-img,.slider-slide figure .slider-img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;display:block;margin:auto;}
+    .slider-radio:nth-of-type(1).is-active~.slider-track{transform:translateX(0%);}
+    .slider-radio:nth-of-type(2).is-active~.slider-track{transform:translateX(-100%);}
+    .slider-radio:nth-of-type(3).is-active~.slider-track{transform:translateX(-200%);}
+    .slider-radio:nth-of-type(4).is-active~.slider-track{transform:translateX(-300%);}
+    .slider-radio:nth-of-type(5).is-active~.slider-track{transform:translateX(-400%);}
+    .slider-radio:nth-of-type(6).is-active~.slider-track{transform:translateX(-500%);}
+    .slider-radio:nth-of-type(7).is-active~.slider-track{transform:translateX(-600%);}
+    .slider-radio:nth-of-type(8).is-active~.slider-track{transform:translateX(-700%);}
+    .slider-radio:nth-of-type(9).is-active~.slider-track{transform:translateX(-800%);}
+    .slider-radio:nth-of-type(10).is-active~.slider-track{transform:translateX(-900%);}
+
+    .slider-dots{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:7px;width:auto;max-width:90%;padding:6px 12px;border-radius:9999px;background:rgba(0, 0, 0, 0.5);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:10;}
+    .slider-dot{display:block;flex:0 0 auto;width:8px;height:8px;border-radius:9999px;background:rgba(255, 255, 255, 0.5);cursor:pointer;transition:width 0.25s ease, background 0.25s ease, transform 0.2s ease;padding: 3px;}
+    .slider-dot:hover{background:rgba(255, 255, 255, 0.9);transform:scale(1.15);}
+
+    .slider-radio:nth-of-type(1).is-active~.slider-dots .slider-dot:nth-child(1),.slider-radio:nth-of-type(2).is-active~.slider-dots .slider-dot:nth-child(2),.slider-radio:nth-of-type(3).is-active~.slider-dots .slider-dot:nth-child(3),.slider-radio:nth-of-type(4).is-active~.slider-dots .slider-dot:nth-child(4),.slider-radio:nth-of-type(5).is-active~.slider-dots .slider-dot:nth-child(5),.slider-radio:nth-of-type(6).is-active~.slider-dots .slider-dot:nth-child(6),.slider-radio:nth-of-type(7).is-active~.slider-dots .slider-dot:nth-child(7),.slider-radio:nth-of-type(8).is-active~.slider-dots .slider-dot:nth-child(8),.slider-radio:nth-of-type(9).is-active~.slider-dots .slider-dot:nth-child(9),.slider-radio:nth-of-type(10).is-active~.slider-dots .slider-dot:nth-child(10){width:22px;background:#ffffff;}
+    .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border:0;}
+
+    @media (max-width: 1360px){
+        .bambu-showcase-sec .bambu-showcase-container{padding:0 24px;}
+        .bambu-showcase-sec .bambu-showcase-heading{font-size:33px!important;}
+    }
+    @media (max-width: 1200px){
+        .h3c-intro-banner-inner,.h3c-feature-row{gap:40px;}
+        .h3c-intro-banner-visual{flex:0 1 50%;height:auto;aspect-ratio:620 / 400;}
+        .h3c-feature-media{flex:0 0 50%;height:auto;aspect-ratio:620 / 400;}
+        .h3c-stat-item--fixed{flex:1 1 0;}
+        .h3c-showcase-tile{flex:0 0 calc((100% - 60px) / 4);}
+        .h3c-specs-label{flex-basis:280px;}
+    }
+    @media (max-width: 1152px){
+        .bambu-showcase-sec{padding:0 0 54px;}
+    }
+    @media (max-width: 991px){
+        .h3c-container{padding:0 30px;}
+        .h3c-stats-row{flex-wrap:wrap;gap:0 20px;}
+        .h3c-stat-item,.h3c-stat-item--fixed{flex:0 0 calc((100% - 20px) / 2);white-space:normal;}
+        .h3c-stat-item:nth-child(2n){border-right:0;}
+        .h3c-feature-title{font-size:24px!important;}
+        .h3c-footnotes{padding:32px 0;}
+        .h3c-showcase-tile{flex:0 0 calc((100% - 40px) / 3);}
+        .h3c-material-card{flex:0 0 calc((100% - 20px) / 2);}
+        .h3c-specs-label{flex-basis:220px;}
+    }
+    @media (max-width: 960px){
+        .bambu-showcase-sec .bambu-showcase-heading{font-size:28px!important;}
+    }
+    @media (max-width: 767px){
+        .h3c-container{padding:0 16px;}
+        .h3c-section-title{font-size:26px!important;}
+        .h3c-intro-banner-inner{flex-direction:column-reverse;align-items:stretch;gap:20px;padding-top:48px;padding-bottom:48px;}
+        .h3c-intro-banner-visual{flex:0 0 auto;width:100%;height:236px;aspect-ratio:auto;}
+        .h3c-intro-banner-title{font-size:26px!important;}
+        .h3c-key-features{padding:48px 0;}
+        .h3c-stat-item,.h3c-stat-item--fixed{padding:28px 16px;}
+        .h3c-stat-value{font-size:22px;}
+        .h3c-feature-list{padding-bottom:9px;}
+        .h3c-feature-row{flex-direction:column;align-items:stretch;gap:20px;}
+        .h3c-feature-row--media-right{flex-direction:column-reverse;}
+        .h3c-feature-media{flex:0 0 auto;width:100%;height:236px;aspect-ratio:auto;}
+        .h3c-feature-title{font-size:22px;}
+        .h3c-media-dots{bottom:12px;}
+        .h3c-feature-cards{padding-bottom:15px;}
+        .h3c-feature-cards-track{overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+        .h3c-feature-cards-track::-webkit-scrollbar{display:none;}
+        .h3c-feature-card{flex:1 1 100%;scroll-snap-align:start;}
+        .h3c-feature-card-body{padding:0 16px 20px;}
+        .h3c-ams-media{height:236px;}
+        .h3c-ams-media--short{height:236px;}
+        .h3c-footnotes{padding:24px 0 0;}
+        .h3c-showcase,.h3c-box-contents,.h3c-materials,.h3c-specs,.h3c-faq{padding:48px 0;}
+        .h3c-showcase-tiles{gap:20px;}
+        .h3c-showcase-tile{flex:0 0 calc((100% - 20px) / 2);}
+        .h3c-box-item,.h3c-box-qty{padding-left:16px;}
+        .h3c-material-card{flex:0 0 100%;padding:20px 16px;}
+        .h3c-material-card-image{height:215px;}
+        .h3c-material-card-price{font-size:18px;}
+        .h3c-specs-label{flex-basis:140px;padding:16px 8px 16px 16px;}
+        .h3c-specs-value{padding:16px 8px 16px 16px;}
+        .h3c-faq-item{padding:20px 16px;}
+        .h3c-showcase-tile-title{font-size:16px;}
+        .bambu-showcase-sec .bambu-showcase-heading{width:100%;margin:0 0 15px;}
+        .bambu-showcase-sec .bambu-showcase-desc{width:100%;}
+        .bambu-showcase-sec .bambu-showcase-notes{padding:0;}
+        .tpu75a-feature-row{flex-direction:column;align-items:stretch;gap:20px;}
+        .tpu75a-feature-media{order:-1;flex:0 0 auto;width:100%;height:236px;aspect-ratio:auto;}
+        .tpu75a-slider-dots{bottom:12px;}
+    }
+</style>
+<section class="h3c-video-section" aria-label="Bambu Lab H3C hero video">
+    <div class="h3c-video-frame">
+        <iframe title="Bambu Lab H3C – Hero Banner video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen
+                srcdoc="<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{width:100%;height:100%;overflow:hidden;background:#20262b;}
+a{position:relative;display:block;width:100%;height:100%;}
+.cover{display:block;width:100%;height:100%;object-fit:cover;}
+.play{position:absolute;left:50%;top:50%;width:120px;height:120px;transform:translate(-50%,-50%);}
+@media (max-width:600px){
+.play{width:72px;height:72px;}
+}
+</style><a href='https://www.youtube.com/embed/yXEO0DfjzqU?autoplay=1&amp;rel=0' aria-label='Play video: Bambu Lab H3C – Hero Banner'><img class='cover' src='https://www.dynamism.com/media/catalog/products/bambu-lab-h3c-combo3.png' alt='Bambu Lab H3C tool changer 3D printer, front view'><img class='play' src='{{media url='catalog/products/slider-dots-1-of-2.png'}}' alt=''></a>"></iframe>
+    </div>
+</section>
+
+<section class="h3c-intro-banner">
+    <div class="h3c-container h3c-intro-banner-inner">
+        <div class="h3c-intro-banner-copy">
+            <h2 class="h3c-intro-banner-title">Bambu Lab H3C</h2>
+            <p class="h3c-intro-banner-text">Tool Changer. Game Changer.<br>A new era of 3D printing starts here.</p>
+        </div>
+        <div class="h3c-intro-banner-visual" role="img" aria-label="Bambu Lab H3C tool changer 3D printer, front view"></div>
+    </div>
+</section>
+
+<section class="h3c-key-features" id="key-features">
+    <div class="h3c-container h3c-key-features-inner">
+
+        <div class="h3c-section-head">
+            <h2 class="h3c-section-title">Key Features</h2>
+            <p class="h3c-section-intro">9-Material Printing, Low Purge Waste · 6-Second Material Switching* · Prints Ultra-soft TPU 3× Faster* · Fully Enclosed Filament Storage &amp; Feeding · Expandable Crafting Tools*</p>
+        </div>
+
+        <div class="h3c-stats-row">
+            <div class="h3c-stat-item">
+                <span class="h3c-stat-value">3.4s</span>
+                <span class="h3c-stat-label">Tool Change</span>
+            </div>
+            <div class="h3c-stat-item h3c-stat-item--fixed">
+                <span class="h3c-stat-value">6s</span>
+                <span class="h3c-stat-label">Material Switch</span>
+            </div>
+            <div class="h3c-stat-item">
+                <span class="h3c-stat-value">0.038g</span>
+                <span class="h3c-stat-label">Low Purge*</span>
+            </div>
+            <div class="h3c-stat-item">
+                <span class="h3c-stat-value">330 × 320 × 325 mm</span>
+                <span class="h3c-stat-label">Build Volume</span>
+            </div>
+        </div>
+
+        <div class="h3c-feature-list">
+            <div class="h3c-feature-row">
+                <div class="h3c-feature-media">
+                    <iframe title="Bambu Lab H3C – SwapTek™ video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen
+                            srcdoc="<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{width:100%;height:100%;overflow:hidden;background:#000;}
+a{position:relative;display:block;width:100%;height:100%;}
+.cover{display:block;width:100%;height:100%;object-fit:cover;}
+.play{position:absolute;left:50%;top:50%;width:120px;height:120px;transform:translate(-50%, -50%);opacity:1;visibility:visible;display:block;pointer-events:none;}
+a:hover .play,a:focus .play{opacity:1;}
+@media (max-width:500px){
+.play{width:72px;height:72px;}
+}
+</style><a href='https://www.youtube.com/embed/gbcFyY8qZuQ?autoplay=1&amp;rel=0' aria-label='Play video: Bambu Lab H3C – SwapTek™'><img class='cover' src='https://www.dynamism.com/media/catalog/products/feature-swaptek-cover.jpg' alt='Bambu Lab H3C SwapTek™ rack of nine PrintTools'><img class='play' src='{{media url='catalog/products/slider-dots-1-of-2.png'}}' alt=''></a>"></iframe>
+                </div>
+                <div class="h3c-feature-copy">
+                    <h3 class="h3c-feature-title">SwapTek™ - 6-second print-to-print material switch</h3>
+                    <div class="h3c-feature-text">
+                        <p>Nine PrintTools, each with its own dedicated filament path and heater, keep every material loaded, preheated, and ready to print. No need to retract one filament before loading another. With an optimized design, fine-tuned parameters, and active preheating, switching between PrintTools takes as little as 6 seconds.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="h3c-feature-row h3c-feature-row--media-right">
+                <div class="h3c-feature-copy">
+                    <h3 class="h3c-feature-title">Active Pre-Heat</h3>
+                    <div class="h3c-feature-text">
+                        <p>Preheat the next nozzle before you need it.</p>
+                        <p>Heating a nozzle usually means waiting. Active Pre-Heat looks ahead to the next tool change and warms the incoming nozzle while the current one is still printing—so the new material starts laying down within 6 seconds.</p>
+                    </div>
+                </div>
+                <div class="h3c-feature-media">
+                    <iframe title="Bambu Lab H3C – Active Pre-Heat video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen
+                            srcdoc="<style>
+              *{margin:0;padding:0;box-sizing:border-box;}
+              html,body{width:100%;height:100%;overflow:hidden;background:#000;}
+              a{position:relative;display:block;width:100%;height:100%;}
+              .cover{display:block;width:100%;height:100%;object-fit:cover;}
+              .play{position:absolute;left:50%;top:50%;width:120px;height:120px;transform:translate(-50%, -50%);opacity:1;visibility:visible;display:block;pointer-events:none;}
+              a:hover .play,a:focus .play{opacity:1;}
+              @media (max-width:500px){
+              .play{width:72px;height:72px;}
+              }
+              </style><a href='https://www.youtube.com/embed/1w3m2l3ssyg?autoplay=1&amp;rel=0' aria-label='Play video: Bambu Lab H3C – Active Pre-Heat'><img class='cover' src='https://www.dynamism.com/media/catalog/products/feature-active-preheat-cover.jpg' alt='Bambu Lab H3C Active Pre-Heat warming the next PrintTool nozzle'><img class='play' src='{{media url='catalog/products/slider-dots-1-of-2.png'}}' alt=''></a>"></iframe>
+                </div>
+            </div>
+
+            <div class="tpu75a-feature-row">
+                <div class="tpu75a-feature-media">
+
+
+                    <div class="tpu75a-feature-slider pdp-slider" data-visible='{"0":1}'>
+                        <div class="tpu75a-slider-track pdp-slider-track">
+                            <div class="tpu75a-slider-slide pdp-slider-slot">
+                                <img class="tpu75a-feature-media-img"
+                                    data-pdp-bind="img"
+                                    data-pdp-bind-alt="alt"
+                                    src="{{media url='catalog/products/feature-color-mixing-frame.jpg'}}"
+                                    width="620"
+                                    height="400"
+                                    loading="lazy"
+                                    alt="Full-color floral photo frame printed with CMYKW color mixing on the Bambu Lab H3C">
+                            </div>
+                        </div>
+
+                        <div class="tpu75a-slider-dots">
+                            <button type="button" class="tpu75a-slider-dot" data-pdp-goto="0" aria-label="Show slide 1"></button>
+                            <button type="button" class="tpu75a-slider-dot" data-pdp-goto="1" aria-label="Show slide 2"></button>
+                        </div>
+
+                        <div class="pdp-slider-slides" style="display:none">
+                            <div class="pdp-slider-slide">
+                                <span data-field="img">{{media url='catalog/products/feature-color-mixing-frame.jpg'}}</span>
+                                <span data-field="alt">Full-color floral photo frame printed with CMYKW color mixing on the Bambu Lab H3C</span>
+                            </div>
+                            <div class="pdp-slider-slide">
+                                <span data-field="img">{{media url='catalog/products/showcase-floral-frame2.jpg'}}</span>
+                                <span data-field="alt">Close-up of CMYKW color mixing detail on a floral frame printed on the Bambu Lab H3C</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+
+                </div>
+                <div class="tpu75a-feature-copy">
+                    <h3 class="tpu75a-feature-title">Color Mixing</h3>
+                    <div class="h3c-feature-text">
+                        <p>Print full spectrum from just a handful of filaments.*</p>
+                        <p>Full-color printing once required countless time-consuming material changes. SwapTek™ dramatically reduces PrintTool switching time, making CMYKW color mixing through layered deposition faster and more practical than ever. With nine dedicated PrintTools and five-color CMYKW mixing, the H3C produces a vast spectrum of colors without requiring a separate spool for every shade. The result? Vibrant, full-color figurines with incredible detail.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="h3c-feature-row h3c-feature-row--media-right">
+                <div class="h3c-feature-copy">
+                    <h3 class="h3c-feature-title">FlexFeed Extruder</h3>
+                    <div class="h3c-feature-text">
+                        <p>Soft TPU, up to 3× faster*—without jams*.</p>
+                        <p>Printing soft TPU has traditionally been slow because flexible filament can buckle before reaching the nozzle, limiting extrusion speed. FlexFeed supports both 1.75 mm and 2.85 mm filament, with dedicated 2.85 mm TPU providing greater resistance to buckling and higher volumetric flow. The result? Reliable printing with TPU as soft as 75A at up to 3× the flow rate of traditional printers.</p>
+                        <p>FlexFeed switches seamlessly between 1.75 mm and 2.85 mm filaments. A cam-driven mechanism, powered by a PMSM motor, keeps tension precise and consistent—so every extrusion stays rock-solid.</p>
+                    </div>
+                </div>
+                <div class="h3c-feature-media">
+                    <iframe title="Bambu Lab H3C – FlexFeed Extruder video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen
+                            srcdoc="<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{width:100%;height:100%;overflow:hidden;background:#000;}
+a{position:relative;display:block;width:100%;height:100%;}
+.cover{display:block;width:100%;height:100%;object-fit:cover;}
+.play{position:absolute;left:50%;top:50%;width:120px;height:120px;transform:translate(-50%, -50%);opacity:1;visibility:visible;display:block;pointer-events:none;}
+a:hover .play,a:focus .play{opacity:1;}
+@media (max-width:500px){
+.play{width:72px;height:72px;}
+}
+</style><a href='https://www.youtube.com/embed/UY6eLrZKvMo?autoplay=1&amp;rel=0' aria-label='Play video: Bambu Lab H3C – FlexFeed Extruder'><img class='cover' src='https://www.dynamism.com/media/catalog/products/feature-flexfeed-cover.jpg' alt='Bambu Lab H3C FlexFeed extruder feeding 2.85 mm TPU filament'><img class='play' src='{{media url='catalog/products/slider-dots-1-of-2.png'}}' alt=''></a>"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="h3c-feature-cards pdp-slider" data-visible='{"0":1,"768":2}'>
+            <div class="h3c-feature-cards-track pdp-slider-track">
+                <div class="h3c-feature-card pdp-slider-slot">
+                    <div class="h3c-feature-card-media">
+                        <img data-pdp-bind="img" data-pdp-bind-alt="alt" alt="SVEINS Ridgeline Bag printed in multi-color TPU on the Bambu Lab H3C" src="{{media url='catalog/products/card-sveins-ridgeline-bag.jpg'}}" loading="lazy">
+                    </div>
+                    <div class="h3c-feature-card-body">
+                        <h3 class="h3c-feature-card-title" data-pdp-bind="title">SVEINS Ridgeline Bag</h3>
+                        <p class="h3c-feature-card-subtitle" data-pdp-bind="subtitle">Multi-color TPU</p>
+                    </div>
+                </div>
+                <div class="h3c-feature-card pdp-slider-slot">
+                    <div class="h3c-feature-card-media">
+                        <img data-pdp-bind="img" data-pdp-bind-alt="alt" alt="BounceBerry X Trainer printed in flexible materials on the Bambu Lab H3C" src="{{media url='catalog/products/showcase-bounceberry-trainer.jpg'}}" loading="lazy">
+                    </div>
+                    <div class="h3c-feature-card-body">
+                        <h3 class="h3c-feature-card-title" data-pdp-bind="title">BounceBerry X Trainer</h3>
+                        <p class="h3c-feature-card-subtitle" data-pdp-bind="subtitle">Multi-material Flexible</p>
+                    </div>
+                </div>
+            </div>
+            <div class="h3c-page-indicator">
+                <button type="button" class="h3c-page-indicator-dot" data-pdp-goto="0" aria-label="Show SVEINS Ridgeline Bag"></button>
+                <button type="button" class="h3c-page-indicator-dot" data-pdp-goto="1" aria-label="Show BounceBerry X Trainer"></button>
+                <button type="button" class="h3c-page-indicator-dot" data-pdp-goto="2" aria-label="Show Floral Frame"></button>
+                <button type="button" class="h3c-page-indicator-dot" data-pdp-goto="3" aria-label="Show Hinge Lamp"></button>
+                <button type="button" class="h3c-page-indicator-dot" data-pdp-goto="4" aria-label="Show Maker Watch"></button>
+                <button type="button" class="h3c-page-indicator-dot" data-pdp-goto="5" aria-label="Show FROSTSPINE Dragon Bust"></button>
+            </div>
+
+            <div class="pdp-slider-slides" style="display:none">
+                <div class="pdp-slider-slide">
+                    <span data-field="img">{{media url='catalog/products/card-sveins-ridgeline-bag.jpg'}}</span>
+                    <span data-field="alt">SVEINS Ridgeline Bag printed in multi-color TPU on the Bambu Lab H3C</span>
+                    <span data-field="title">SVEINS Ridgeline Bag</span>
+                    <span data-field="subtitle">Multi-color TPU</span>
+                </div>
+                <div class="pdp-slider-slide">
+                    <span data-field="img">{{media url='catalog/products/showcase-bounceberry-trainer.jpg'}}</span>
+                    <span data-field="alt">BounceBerry X Trainer printed in flexible materials on the Bambu Lab H3C</span>
+                    <span data-field="title">BounceBerry X Trainer</span>
+                    <span data-field="subtitle">Multi-material Flexible</span>
+                </div>
+                <div class="pdp-slider-slide">
+                    <span data-field="img">{{media url='catalog/products/card-sveins-ridgeline-bagslide2.png'}}</span>
+                    <span data-field="alt">SVEINS Ridgeline Bag printed in multi-color TPU on the Bambu Lab H3C</span>
+                    <span data-field="title">SVEINS Ridgeline Bag</span>
+                    <span data-field="subtitle">Multi-color TPU</span>
+                </div>
+                <div class="pdp-slider-slide">
+                    <span data-field="img">{{media url='catalog/products/showcase-bounceberry-trainerslide2.png'}}</span>
+                    <span data-field="alt">Runner in a crouched start wearing green BounceBerry X Trainers printed in flexible TPU</span>
+                    <span data-field="title">BounceBerry X Trainer</span>
+                    <span data-field="subtitle">Multi-material Flexible</span>
+                </div>
+                <div class="pdp-slider-slide">
+                    <span data-field="img">{{media url='catalog/products/card-sveins-ridgeline-bagslide3.png'}}</span>
+                    <span data-field="alt">Close-up of the SVEINS Ridgeline Bag strap and TPU mesh</span>
+                    <span data-field="title">SVEINS Ridgeline Bag</span>
+                    <span data-field="subtitle">Multi-color TPU</span>
+                </div>
+                <div class="pdp-slider-slide">
+                    <span data-field="img">{{media url='catalog/products/showcase-bounceberry-trainerslide3.png'}}</span>
+                    <span data-field="alt">Underside of the BounceBerry X Trainer showing the green and red printed TPU sole</span>
+                    <span data-field="title">BounceBerry X Trainer</span>
+                    <span data-field="subtitle">Multi-material Flexible</span>
+                </div>
+                <div class="pdp-slider-slide">
+                    <span data-field="img">{{media url='catalog/products/card-sveins-ridgeline-bagslide4.png'}}</span>
+                    <span data-field="alt">Close-up of the SVEINS Ridgeline Bag showing its textured multi-color TPU</span>
+                    <span data-field="title">SVEINS Ridgeline Bag</span>
+                    <span data-field="subtitle">Multi-color TPU</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-row">
+
+            <div class="feature-media">
+                <div class="pure-slider pdp-slider" data-visible='{"0":1}'>
+
+                    <div class="slider-track pdp-slider-track">
+                        <div class="slider-slide pdp-slider-slot">
+                            <figure>
+                                <img class="slider-img"
+                                    data-pdp-bind="img"
+                                    data-pdp-bind-alt="alt"
+                                    src="{{media url='catalog/products/feature-mixed-nozzle--slide.jpg'}}"
+                                    loading="lazy"
+                                    alt="Maker Watch dial printed with mixed nozzle sizes on the Bambu Lab H3C">
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div class="slider-dots">
+                        <button type="button" class="slider-dot" data-pdp-goto="0" aria-label="Show slide 1"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="1" aria-label="Show slide 2"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="2" aria-label="Show slide 3"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="3" aria-label="Show slide 4"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="4" aria-label="Show slide 5"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="5" aria-label="Show slide 6"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="6" aria-label="Show slide 7"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="7" aria-label="Show slide 8"></button>
+                    </div>
+
+                    <div class="pdp-slider-slides" style="display:none">
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-mixed-nozzle--slide.jpg'}}</span>
+                            <span data-field="alt">Maker Watch dial printed with mixed nozzle sizes on the Bambu Lab H3C</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-mixed-nozzle--slide1.png'}}</span>
+                            <span data-field="alt">Maker Watch printed in one piece on the Bambu Lab H3C</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-mixed-nozzle--slide2.png'}}</span>
+                            <span data-field="alt">Maker Watch case and 75A TPU band</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-mixed-nozzle--slide3.png'}}</span>
+                            <span data-field="alt">Maker Watch case back</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-mixed-nozzle--slide4.png'}}</span>
+                            <span data-field="alt">Maker Watch clear crystal</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-mixed-nozzle--slide5.png'}}</span>
+                            <span data-field="alt">Maker Watch crown</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-mixed-nozzle--slide6.png'}}</span>
+                            <span data-field="alt">Maker Watch hour hand</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/watch-minute-hand-showcase-slide.png'}}</span>
+                            <span data-field="alt">Maker Watch minute hand</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+
+            <div class="feature-copy">
+                <h3 class="feature-title">Mixed Nozzle Sizes*</h3>
+                <div class="feature-text">
+                    <p><strong>Speed where you want it. Detail where it matters.</strong></p>
+                    <p>The dial, case, and flexible TPU band are printed together as one piece. Fine dial details call for a 0.2 mm nozzle, the case is better suited to 0.4 mm, and the soft band requires a dedicated 0.4 mm TPU nozzle. H3C can carry different nozzle sizes at once. Paired with Bambu Studio’s new mixed-diameter toolpath planning algorithm, each nozzle prints at a layer height that suits it and plays to its strengths, without having to share a single layer height.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="h3c-feature-list">
+
+            <div class="h3c-feature-row h3c-feature-row--media-right">
+                <div class="h3c-feature-copy">
+                    <h3 class="h3c-feature-title">Retractable Rack</h3>
+                    <div class="h3c-feature-text">
+                        <p>It's all about curiosity.</p>
+                        <p>Watching a print come to life is part of the magic of 3D printing. That's why the rack retracts out of view, giving you a clear look inside the chamber. Pull up a chair, watch the first layer take shape, and enjoy the process. It's something that never gets old.</p>
+                    </div>
+                </div>
+                <div class="h3c-feature-media h3c-feature-media--light">
+                    <iframe title="Bambu Lab H3C – Retractable Rack video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen
+                            srcdoc="<style>
+              *{margin:0;padding:0;box-sizing:border-box;}
+              html,body{width:100%;height:100%;overflow:hidden;background:#fff;}
+              a{position:relative;display:block;width:100%;height:100%;}
+              .cover{display:block;width:100%;height:100%;object-fit:contain;}
+              .play{position:absolute;left:50%;top:50%;width:120px;height:120px;transform:translate(-50%, -50%);opacity:1;visibility:visible;display:block;pointer-events:none;}
+              a:hover .play,a:focus .play{opacity:1;}
+              @media (max-width:500px){
+              .play{width:72px;height:72px;}
+              }
+              </style><a href='https://www.youtube.com/embed/IKHSzBz0mjg?autoplay=1&amp;rel=0' aria-label='Play video: Bambu Lab H3C – Retractable Rack'><img class='cover' src='https://www.dynamism.com/media/catalog/products/feature-retractable-rack-cover.jpg' alt='Bambu Lab H3C PrintTool rack retracted for a clear view into the chamber'><img class='play' src='{{media url='catalog/products/slider-dots-1-of-2.png'}}' alt=''></a>"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-row">
+            <div class="feature-media">
+                <div class="pure-slider pdp-slider" data-visible='{"0":1}'>
+
+                    <div class="slider-track pdp-slider-track">
+                        <div class="slider-slide pdp-slider-slot">
+                            <figure>
+                                <img class="slider-img"
+                                    data-pdp-bind="img"
+                                    data-pdp-bind-alt="alt"
+                                    src="{{media url='catalog/products/feature-crafttools-card-cut.jpg'}}"
+                                    loading="lazy"
+                                    alt="Maker Watch crown">
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div class="slider-dots">
+                        <button type="button" class="slider-dot" data-pdp-goto="0" aria-label="Show slide 1"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="1" aria-label="Show slide 2"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="2" aria-label="Show slide 3"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="3" aria-label="Show slide 4"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="4" aria-label="Show slide 5"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="5" aria-label="Show slide 6"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="6" aria-label="Show slide 7"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="7" aria-label="Show slide 8"></button>
+                    </div>
+
+                    <div class="pdp-slider-slides" style="display:none">
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-crafttools-card-cut.jpg'}}</span>
+                            <span data-field="alt">Layered paper portrait cut with the Bambu Lab H3C CutTool</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-crafttools-card-cut1.jpg'}}</span>
+                            <span data-field="alt">Bambu Lab H3C tool rack with the CutTool highlighted</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-crafttools-card-cut2.jpg'}}</span>
+                            <span data-field="alt">Leather debossed with a logo using the Bambu Lab H3C DebossTool</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-crafttools-card-cut3.jpg'}}</span>
+                            <span data-field="alt">Bambu Lab H3C tool rack with the DebossTool highlighted</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-crafttools-card-cut4.jpg'}}</span>
+                            <span data-field="alt">Colorful illustration drawn with the Bambu Lab H3C DrawTool</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-crafttools-card-cut5.jpg'}}</span>
+                            <span data-field="alt">Bambu Lab H3C tool rack with the DrawTool highlighted</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-crafttools-card-cut6.jpg'}}</span>
+                            <span data-field="alt">Gold foil pattern applied with the Bambu Lab H3C</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-crafttools-card-cut7.jpg'}}</span>
+                            <span data-field="alt">Bambu Lab H3C tool rack with the foil transfer tool highlighted</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feature-copy">
+                <h3 class="feature-title">More Than 3D Printing (Optional)</h3>
+                <div class="feature-text">
+                    <p><strong>Print. Cut. Draw. Deboss. All in one machine, all on its own.</strong></p>
+                    <p>SwapTek™ isn't limited to PrintTools. Optional CutTool, DrawTool, DebossTool—and more—mount the same way and switch automatically. Multi-process projects no longer mean multiple machines, manual swaps, or repeated setups. One job, every process, hands off.</p>
+                    <p>Deboss · Blade-cut · Draw · Foil-transfer</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="h3c-ams-showcase">
+            <div class="h3c-ams-head">
+                <h3 class="h3c-feature-title">AMS 3H - Filament Management Built for Tool Changer</h3>
+                <div class="h3c-feature-text h3c-ams-intro">
+                    <p>A fully enclosed, integrated filament management system built for SwapTek™: every roll stays sealed against moisture and feeds automatically into the PrintTool. A built-in 2-slot dryer takes extra care of the most hygroscopic filaments—PA, PET, and TPU.</p>
+                    <p>9-Slot · 85°C Dryer* · Auto-Loading</p>
+                </div>
+            </div>
+
+            <div class="h3c-ams-media">
+
+                <div class="tpu75a-feature-slider pdp-slider" data-visible='{"0":1}'>
+                    <div class="tpu75a-slider-track pdp-slider-track">
+                        <div class="tpu75a-slider-slide pdp-slider-slot">
+                            <img class="tpu75a-feature-media-img"
+                                data-pdp-bind="img"
+                                data-pdp-bind-alt="alt"
+                                src="{{media url='catalog/products/feature-ams3h-cover.jpg'}}"
+                                width="620"
+                                height="400"
+                                loading="lazy"
+                                alt="Bambu Lab AMS 3H nine-slot filament system">
+
+                            <button type="button" class="pdp-slider-play" aria-label="Play video" hidden></button>
+                            <div class="pdp-slider-video" hidden></div>
+                        </div>
+                    </div>
+
+                    <div class="tpu75a-slider-dots">
+                        <button type="button" class="tpu75a-slider-dot" data-pdp-goto="0" aria-label="Show slide 1"></button>
+                        <button type="button" class="tpu75a-slider-dot" data-pdp-goto="1" aria-label="Show slide 2 (Video)"></button>
+                        <button type="button" class="tpu75a-slider-dot" data-pdp-goto="2" aria-label="Show slide 3"></button>
+                    </div>
+
+                    <div class="pdp-slider-slides" style="display:none">
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-ams3h-cover.jpg'}}</span>
+                            <span data-field="alt">Bambu Lab AMS 3H nine-slot filament system</span>
+                        </div>
+
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/slide-feature-ams3h-cover2.jpg'}}</span>
+                            <span data-field="alt">Bambu Lab AMS 3H nine-slot filament system video.</span>
+                            <span data-field="video">https://www.youtube.com/embed/G6kNNEdf3Zg?autoplay=1&amp;rel=0</span>
+                        </div>
+
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/showcase-floral-frame3.jpg'}}</span>
+                            <span data-field="alt">Filament spools loading automatically into the Bambu Lab AMS 3H</span>
+                        </div>
+                    </div>
+                </div>
+                    
+            </div>
+
+
+            <div class="h3c-ams-detail">
+                <div class="h3c-ams-detail-copy">
+                    <ol class="h3c-ams-detail-list">
+                        <li>Auto Filament Loader</li>
+                    </ol>
+                    <div class="h3c-feature-text">
+                        <p>No guesswork on loading.</p>
+                        <p>No more manual loading. Drop a filament into any of the nine slots and the AMS 3H detects, routes, and engages it with the PrintTool automatically—across all 9 paths.</p>
+                    </div>
+                </div>
+                <div class="h3c-ams-media h3c-ams-media--short">
+                    <iframe title="Bambu Lab H3C – Auto Filament Loader video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen
+                            srcdoc="<style>
+          *{margin:0;padding:0;box-sizing:border-box;}
+          html,body{width:100%;height:100%;overflow:hidden;background:#000;}
+          a{position:relative;display:block;width:100%;height:100%;}
+          .cover{display:block;width:100%;height:100%;object-fit:cover;}
+          .play{position:absolute;left:50%;top:50%;width:120px;height:120px;transform:translate(-50%, -50%);opacity:1;visibility:visible;display:block;pointer-events:none;}
+          a:hover .play,a:focus .play{opacity:1;}
+          @media (max-width:500px){
+          .play{width:72px;height:72px;}
+          }
+          </style><a href='https://www.youtube.com/embed/2Kbg6gMUSMM?autoplay=1&amp;rel=0' aria-label='Play video: Bambu Lab H3C – Auto Filament Loader'><img class='cover' src='https://www.dynamism.com/media/catalog/products/feature-ams3h-loader.jpg' alt='Filament spools loading automatically into the Bambu Lab AMS 3H'><img class='play' src='{{media url='catalog/products/slider-dots-1-of-2.png'}}' alt=''></a>"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-row">
+            <div class="feature-media">
+
+                <div class="pure-slider pdp-slider" data-visible='{"0":1}'>
+
+                    <div class="slider-track pdp-slider-track">
+                        <div class="slider-slide pdp-slider-slot">
+                            <figure>
+                                <img class="slider-img"
+                                    data-pdp-bind="img"
+                                    data-pdp-bind-alt="alt"
+                                    src="{{media url='catalog/products/feature-ams3h-dryer.jpg'}}"
+                                    loading="lazy"
+                                    alt="Filament spool drying in the Bambu Lab AMS 3H built-in dryer">
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div class="slider-dots">
+                        <button type="button" class="slider-dot" data-pdp-goto="0" aria-label="Show slide 1"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="1" aria-label="Show slide 2"></button>
+                        <button type="button" class="slider-dot" data-pdp-goto="2" aria-label="Show slide 3"></button>
+                    </div>
+
+                    <div class="pdp-slider-slides" style="display:none">
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-ams3h-dryer.jpg'}}</span>
+                            <span data-field="alt">Filament spool drying in the Bambu Lab AMS 3H built-in dryer</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-ams3h-dryers24.jpg'}}</span>
+                            <span data-field="alt">Clean honeycomb print from dried filament</span>
+                        </div>
+                        <div class="pdp-slider-slide">
+                            <span data-field="img">{{media url='catalog/products/feature-ams3h-dryers33.jpg'}}</span>
+                            <span data-field="alt">Honeycomb print with stringing from moist filament</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="feature-copy">
+                <h3 class="feature-title">Built-In Dryer</h3>
+                <div class="h3c-feature-text">
+                    <p>Dry while you print.</p>
+                    <p>A dedicated 2-slot dryer sits right in the filament slots and works with SwapTek™—drying on demand or mid-print*, so prep never stalls production. It reaches 85°C*, enough for engineering-grade PA, PC, and carbon-fiber-filled filaments.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="h3c-feature-list">
+
+            <div class="h3c-feature-row h3c-feature-row--media-right">
+                <div class="h3c-feature-copy">
+                    <h3 class="h3c-feature-title">Auxiliary AMS*</h3>
+                    <div class="h3c-feature-text">
+                        <p>Nine materials, with room for more.</p>
+                        <p>Most toolchangers limit the number of materials to their available tools. The H3C goes further. Connect existing Bambu Lab AMS units through PrintTool No. 1 to support up to 24 filament spools, unlocking more colors and materials in a single print without changing your workflow. Already own an AMS? Simply connect it and expand your possibilities.</p>
+                    </div>
+                </div>
+                <div class="h3c-feature-media h3c-feature-media--light h3c-feature-media--contain">
+                    <img alt="Diagram of additional Bambu Lab AMS units connected to the H3C for up to 24 spools" src="{{media url='catalog/products/feature-auxiliary-ams.jpg'}}" loading="lazy">
+                </div>
+            </div>
+
+            <div class="tpu75a-feature-row">
+                <div class="tpu75a-feature-media">
+
+                    <div class="tpu75a-feature-slider pdp-slider" data-visible='{"0":1}'>
+                        <div class="tpu75a-slider-track pdp-slider-track">
+                            <div class="tpu75a-slider-slide pdp-slider-slot">
+                                <img class="tpu75a-feature-media-img"
+                                    data-pdp-bind="img"
+                                    data-pdp-bind-alt="alt"
+                                    src="{{media url='catalog/products/feature-integrated-design.jpg'}}"
+                                    width="620"
+                                    height="400"
+                                    loading="lazy"
+                                    alt="Bambu Lab H3C with integrated AMS 3H filament storage and compact footprint">
+                            </div>
+                        </div>
+
+                        <div class="tpu75a-slider-dots">
+                            <button type="button" class="tpu75a-slider-dot" data-pdp-goto="0" aria-label="Show slide 1"></button>
+                            <button type="button" class="tpu75a-slider-dot" data-pdp-goto="1" aria-label="Show slide 2"></button>
+                        </div>
+
+                        <div class="pdp-slider-slides" style="display:none">
+                            <div class="pdp-slider-slide">
+                                <span data-field="img">{{media url='catalog/products/feature-integrated-design.jpg'}}</span>
+                                <span data-field="alt">Bambu Lab H3C with integrated AMS 3H filament storage and compact footprint</span>
+                            </div>
+                            <div class="pdp-slider-slide">
+                                <span data-field="img">{{media url='catalog/products/feature-integrated-design2.jpg'}}</span>
+                                <span data-field="alt">Other toolchanger with external filament spools, wider footprint</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="tpu75a-feature-copy">
+                    <h3 class="tpu75a-feature-title">Integrated Design</h3>
+                    <div class="h3c-feature-text">
+                        <p>Filament storage, built in. Not hanging off.</p>
+                        <p>No spools hanging off the side, no dryer taking up valuable workspace. The H3C integrates filament storage and drying into a clean, compact design, maintaining a footprint comparable to a single-nozzle printer. No external racks or exposed filament paths. Just one streamlined, all-in-one printing solution.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="h3c-feature-row h3c-feature-row--media-right">
+                <div class="h3c-feature-copy">
+                    <h3 class="h3c-feature-title">Flagship Performance. No Compromise.</h3>
+                    <div class="h3c-feature-text">
+                        <p>Behind the H3C's advanced multi-material capabilities is a foundation engineered for precision and performance. Cross-flow cooling delivers cleaner overhangs, a 65°C heated chamber helps minimize warping with engineering-grade materials, and an advanced motion system maintains fine detail even at high speeds. Complex prints demand more from your printer. The H3C is built to deliver.</p>
+                    </div>
+                </div>
+                <div class="h3c-feature-media">
+                    <iframe title="Bambu Lab H3C – Flagship Performance video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen
+                            srcdoc="<style>
+            *{margin:0;padding:0;box-sizing:border-box;}
+            html,body{width:100%;height:100%;overflow:hidden;background:#000;}
+            a{position:relative;display:block;width:100%;height:100%;}
+            .cover{display:block;width:100%;height:100%;object-fit:cover;}
+            .play{position:absolute;left:50%;top:50%;width:120px;height:120px;transform:translate(-50%, -50%);opacity:1;visibility:visible;display:block;pointer-events:none;}
+            a:hover .play,a:focus .play{opacity:1;}
+            @media (max-width:500px){
+            .play{width:72px;height:72px;}
+            }
+            </style><a href='https://www.youtube.com/embed/ngWHGAs0t_U?autoplay=1&amp;rel=0' aria-label='Play video: Bambu Lab H3C – Flagship Performance'><img class='cover' src='https://www.dynamism.com/media/catalog/products/feature-flagship-performance.jpg' alt='Hands lifting a multi-material print from the Bambu Lab H3C'><img class='play' src='{{media url='catalog/products/slider-dots-1-of-2.png'}}' alt=''></a>"></iframe>
+                </div>
+            </div>
+
+            <div class="tpu75a-feature-row">
+                <div class="tpu75a-feature-media">
+
+                    <div class="tpu75a-feature-slider pdp-slider" data-visible='{"0":1}'>
+                        <div class="tpu75a-slider-track pdp-slider-track">
+                            <div class="tpu75a-slider-slide pdp-slider-slot">
+                                <img class="tpu75a-feature-media-img"
+                                    data-pdp-bind="img"
+                                    data-pdp-bind-alt="alt"
+                                    src="{{media url='catalog/products/feature-motion-system.jpg'}}"
+                                    width="620"
+                                    height="400"
+                                    loading="lazy"
+                                    alt="Bambu Lab H3C lightweight toolhead printing in the 330 × 320 × 325 mm build volume">
+                            </div>
+                        </div>
+
+                        <div class="tpu75a-slider-dots">
+                            <button type="button" class="tpu75a-slider-dot" data-pdp-goto="0" aria-label="Show slide 1"></button>
+                            <button type="button" class="tpu75a-slider-dot" data-pdp-goto="1" aria-label="Show slide 2"></button>
+                        </div>
+
+                        <div class="pdp-slider-slides" style="display:none">
+                            <div class="pdp-slider-slide">
+                                <span data-field="img">{{media url='catalog/products/feature-motion-system.jpg'}}</span>
+                                <span data-field="alt">Bambu Lab H3C lightweight toolhead printing in the 330 × 320 × 325 mm build volume</span>
+                            </div>
+                            <div class="pdp-slider-slide">
+                                <span data-field="img">{{media url='catalog/products/feature-motion-system2.jpg'}}</span>
+                                <span data-field="alt">Bambu Lab H2D toolhead printing, for comparison with the H3C</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="tpu75a-feature-copy">
+                    <h3 class="tpu75a-feature-title">Motion System Upgrade</h3>
+                    <div class="h3c-feature-text">
+                        <p>Lighter head. Faster prints. Same precision.</p>
+                        <p>The toolhead and X-axis assembly are 40% lighter*, reducing inertia for faster, more precise movement. With acceleration reaching 25,000 mm/s² and travel speeds up to 1,400 mm/s, the H3C delivers exceptional speed while minimizing vibrations and ringing that can affect print quality.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="h3c-feature-row h3c-feature-row--media-right">
+                <div class="h3c-feature-copy">
+                    <h3 class="h3c-feature-title">Vision Encoder (Optional)</h3>
+                    <div class="h3c-feature-text">
+                        <p>50 μm motion accuracy. Held for years, not weeks.</p>
+                        <p>For projects where precision matters, from engineering components to production runs, the optional Vision Encoder helps maintain accuracy over time. By providing an absolute optical reference, it enables recalibration to compensate for mechanical wear and drift, restoring motion accuracy to under 50 μm across the build volume. Precision you can rely on, print after print.</p>
+                    </div>
+                </div>
+                <div class="h3c-feature-media">
+                    <iframe title="Bambu Lab H3C – Vision Encoder video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen
+                            srcdoc="<style>
+              *{margin:0;padding:0;box-sizing:border-box;}
+              html,body{width:100%;height:100%;overflow:hidden;background:#000;}
+              a{position:relative;display:block;width:100%;height:100%;}
+              .cover{display:block;width:100%;height:100%;object-fit:cover;}
+              .play{position:absolute;left:50%;top:50%;width:120px;height:120px;transform:translate(-50%, -50%);opacity:1;visibility:visible;display:block;pointer-events:none;}
+              a:hover .play,a:focus .play{opacity:1;}
+              @media (max-width:500px){
+              .play{width:72px;height:72px;}
+              }
+              </style><a href='https://www.youtube.com/embed/avxmchcF88k?autoplay=1&amp;rel=0' aria-label='Play video: Bambu Lab H3C – Vision Encoder'><img class='cover' src='https://www.dynamism.com/media/catalog/products/feature-vision-encoder.jpg' alt='Bambu Lab H3C Vision Encoder calibration pattern on the build plate'><img class='play' src='{{media url='catalog/products/slider-dots-1-of-2.png'}}' alt=''></a>"></iframe>
+                </div>
+            </div>
+
+            <div class="tpu75a-feature-row">
+                <div class="tpu75a-feature-media">
+
+                    <div class="tpu75a-feature-slider pdp-slider" data-visible='{"0":1}'>
+                        <div class="tpu75a-slider-track pdp-slider-track">
+                            <div class="tpu75a-slider-slide pdp-slider-slot">
+                                <img class="tpu75a-feature-media-img"
+                                    data-pdp-bind="img"
+                                    data-pdp-bind-alt="alt"
+                                    src="{{media url='catalog/products/feature-cross-flow-cooling.jpg'}}"
+                                    width="620"
+                                    height="400"
+                                    loading="lazy"
+                                    alt="Bambu Lab H3C cross-flow cooling airflow inside the chamber">
+                            </div>
+                        </div>
+
+                        <div class="tpu75a-slider-dots">
+                            <button type="button" class="tpu75a-slider-dot" data-pdp-goto="0" aria-label="Show slide 1"></button>
+                            <button type="button" class="tpu75a-slider-dot" data-pdp-goto="1" aria-label="Show slide 2"></button>
+                        </div>
+
+                        <div class="pdp-slider-slides" style="display:none">
+                            <div class="pdp-slider-slide">
+                                <span data-field="img">{{media url='catalog/products/feature-cross-flow-cooling.jpg'}}</span>
+                                <span data-field="alt">Bambu Lab H3C cross-flow cooling airflow inside the chamber</span>
+                            </div>
+                            <div class="pdp-slider-slide">
+                                <span data-field="img">{{media url='catalog/products/feature-cross-flow-cooling2.jpg'}}</span>
+                                <span data-field="alt">Overhang printed with cross-flow cooling compared with a sagging overhang</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="tpu75a-feature-copy">
+                    <h3 class="tpu75a-feature-title">Cross-Flow Cooling</h3>
+                    <div class="h3c-feature-text">
+                        <p>Cooled at every level. Print clean, even in summer.</p>
+                        <p>Effective cooling is essential for consistent print quality. That's why the H3C features four layers of cooling working together. A CFD-optimized part cooling fan and dual auxiliary fans help maintain clean overhangs and bridges, even at high speeds. A dedicated PrintTool fan maintains thermal stability during extended printing and frequent PrintTool changes, while a chamber fan draws in cooler air to help regulate internal temperatures*. Together, these systems deliver consistent cooling and reliable print quality across changing ambient temperatures.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tpu75a-feature-row">
+                <div class="tpu75a-feature-copy">
+                    <h3 class="tpu75a-feature-title">350°C Nozzle &amp; Active Chamber Heating</h3>
+                    <div class="h3c-feature-text">
+                        <p>Engineered for High Temperatures, From Nozzle to Chamber.</p>
+                        <p>Engineering-grade filaments demand precise temperature control. The H3C delivers with active dual-zone chamber heating up to 65°C, helping maintain consistent temperatures and minimize warping. All nine hardened-steel nozzles reach up to 350°C, supporting demanding materials such as ABS, PC, PA-CF, PET-CF, and more.</p>
+                    </div>
+                </div>
+                <div class="tpu75a-feature-media">
+
+                    <div class="tpu75a-feature-slider pdp-slider" data-visible='{"0":1}'>
+                        <div class="tpu75a-slider-track pdp-slider-track">
+                            <div class="tpu75a-slider-slide pdp-slider-slot">
+                                <img class="tpu75a-feature-media-img"
+                                    data-pdp-bind="img"
+                                    data-pdp-bind-alt="alt"
+                                    src="{{media url='catalog/products/feature-chamber-heating.jpg'}}"
+                                    width="620"
+                                    height="400"
+                                    loading="lazy"
+                                    alt="Bambu Lab H3C active chamber heating">
+                            </div>
+                        </div>
+
+                        <div class="tpu75a-slider-dots">
+                            <button type="button" class="tpu75a-slider-dot" data-pdp-goto="0" aria-label="Show slide 1"></button>
+                            <button type="button" class="tpu75a-slider-dot" data-pdp-goto="1" aria-label="Show slide 2"></button>
+                        </div>
+
+                        <div class="pdp-slider-slides" style="display:none">
+                            <div class="pdp-slider-slide">
+                                <span data-field="img">{{media url='catalog/products/feature-chamber-heating.jpg'}}</span>
+                                <span data-field="alt">Bambu Lab H3C active chamber heating</span>
+                            </div>
+                            <div class="pdp-slider-slide">
+                                <span data-field="img">{{media url='catalog/products/feature-chamber-heating2.jpg'}}</span>
+                                <span data-field="alt">Print with active chamber heating compared with a warped print</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="h3c-feature-row">
+                <div class="h3c-feature-media">
+                    <img alt="Debossed, drawn, foil-transferred and cut samples made with the Bambu Lab H3C" src="{{media url='catalog/products/feature-more-time-making.jpg'}}" loading="lazy">
+                </div>
+                <div class="h3c-feature-copy">
+                    <h3 class="h3c-feature-title">More Time Making. Less Time Tinkering.</h3>
+                    <div class="h3c-feature-text">
+                        <p>The H3C packs advanced technology into a surprisingly simple experience. Automation handles routine tasks, while AI helps make intelligent adjustments along the way. Whether you've been 3D printing for ten years or just ten minutes, the H3C makes it easy to focus on what matters most: bringing your ideas to life.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="h3c-feature-row h3c-feature-row--media-right">
+                <div class="h3c-feature-copy">
+                    <h3 class="h3c-feature-title">Full-Auto Calibration</h3>
+                    <div class="h3c-feature-text">
+                        <p>Nine tools, calibrated automatically—every time.</p>
+                        <p>With nine PrintTools working together, precision is essential. The H3C automatically handles PrintTool docking calibration, offset compensation for accurate color and material alignment, and bed leveling before every print. No manual adjustments needed.</p>
+                    </div>
+                </div>
+                <div class="h3c-feature-media">
+                    <iframe title="Bambu Lab H3C – Full-Auto Calibration video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen
+                            srcdoc="<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{width:100%;height:100%;overflow:hidden;background:#000;}
+a{position:relative;display:block;width:100%;height:100%;}
+.cover{display:block;width:100%;height:100%;object-fit:cover;}
+.play{position:absolute;left:50%;top:50%;width:120px;height:120px;transform:translate(-50%, -50%);opacity:1;visibility:visible;display:block;pointer-events:none;}
+a:hover .play,a:focus .play{opacity:1;}
+@media (max-width:500px){
+.play{width:72px;height:72px;}
+}
+</style><a href='https://www.youtube.com/embed/hREWaQ2N3qo?autoplay=1&amp;rel=0' aria-label='Play video: Bambu Lab H3C – Full-Auto Calibration'><img class='cover' src='https://www.dynamism.com/media/catalog/products/feature-auto-calibration.jpg' alt='Bambu Lab H3C toolhead running automatic calibration on the build plate'><img class='play' src='{{media url='catalog/products/slider-dots-1-of-2.png'}}' alt=''></a>"></iframe>
+                </div>
+            </div>
+
+            <div class="h3c-feature-row">
+                <div class="h3c-feature-media">
+                    <img alt="Bambu Lab H3C camera monitoring a print inside the chamber" src="{{media url='catalog/products/feature-ai-monitoring.jpg'}}" loading="lazy">
+                </div>
+                <div class="h3c-feature-copy">
+                    <h3 class="h3c-feature-title">AI Monitoring</h3>
+                    <div class="h3c-feature-text">
+                        <p>It watches, so you don't have to.</p>
+                        <p>A full array of vision systems* watches from before the first layer to the last. Up front, the H3C checks the chamber against your slicer setup and flags mismatches while they're easy to fix. Then its AI catches spaghetti, purge-bin jams, and clogs before they cascade. Check in whenever you like.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="h3c-feature-row h3c-feature-row--media-right">
+                <div class="h3c-feature-copy">
+                    <h3 class="h3c-feature-title">All-New HMS with MiniWiki</h3>
+                    <div class="h3c-feature-text">
+                        <p>Pin-point solution right on screen.</p>
+                        <p>The new HMS doesn't just throw an error code at you. It diagnoses the actual cause—narrowing it down, ranking the possibilities, and explaining what each one means in plain language. You see what's wrong, not what might be. Then MiniWiki walks you through the fix, right on the printer's screen. No QR codes. No phones. No flipping between the machine and a help page. Read the step. Do the step. Move on. Most issues resolved before your coffee gets cold.</p>
+                    </div>
+                </div>
+                <div class="h3c-feature-media h3c-feature-media--light h3c-feature-media--contain">
+                    <img alt="Bambu Lab H3C touchscreen showing an HMS fix in MiniWiki" src="{{media url='catalog/products/feature-hms-miniwiki.jpg'}}" loading="lazy">
+                </div>
+            </div>
+        </div>
+
+        <div class="h3c-footnotes">
+            <p class="h3c-footnotes-heading">Note:</p>
+            <p class="h3c-footnotes-item">"6 s" material switch time is based on internal testing under optimal conditions with PLA Basic filament and filament saving purge mode. Actual switching time varies with filament type and slicer settings.</p>
+            <p class="h3c-footnotes-item">"3× faster" refers to the maximum volumetric flow rate measured in internal testing, compared with that of the previous-generation machine using 1.75mm filament measured under the same conditions.</p>
+            <p class="h3c-footnotes-item">"Process tools" refers to CraftTools, which are sold separately.</p>
+            <p class="h3c-footnotes-item">"38 mg" purge volume is based on internal testing under optimal conditions. Actual purge volume varies with print settings and filament type.</p>
+            <p class="h3c-footnotes-item">"Color mixing" requires CMYKW PLA Palette filament to achieve the intended result.</p>
+            <p class="h3c-footnotes-item">"Mix nozzle sizes" requires additional hotends in different diameters, which are sold separately.</p>
+            <p class="h3c-footnotes-item">"Without jams" refers to the improved feeding reliability of TPU printing observed in internal testing. It does not guarantee jam-free operation under all conditions.</p>
+            <p class="h3c-footnotes-item">"85 °C" is measured by the built-in temperature sensor. Readings taken at other points may differ.</p>
+            <p class="h3c-footnotes-item">"Drying while printing" is supported only with selected filaments that remain dimensionally stable at drying temperatures.</p>
+            <p class="h3c-footnotes-item">"Auxiliary AMS" requires previous-generation AMS units, which are sold separately.</p>
+            <p class="h3c-footnotes-item">"40% lighter" refers to the toolhead weight compared with that of the previous-generation H2D printer.</p>
+            <p class="h3c-footnotes-item">"No sag, no melting" describes the relative improvement in cooling performance observed in internal testing. It does not indicate that sagging or melting will not occur under all conditions.</p>
+            <p class="h3c-footnotes-item">"Machine stays in its working range" applies when the machine is operated within the recommended ambient temperature range.</p>
+            <p class="h3c-footnotes-item">"Full array of vision systems" includes the BirdsEye top-view camera, which is sold separately and not included with the printer. AI monitoring functions operate independently of BirdsEye; the camera extends coverage rather than enabling the feature. BirdsEye-enhanced AI monitoring is currently planned for release in the first half of 2027 and is subject to change.</p>
+            <p class="h3c-footnotes-item">MiniWiki covers the most common HMS codes. Less frequent issues link out to the full Bambu Wiki for detailed guidance.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="h3c-showcase" id="applications">
+    <div class="h3c-container h3c-showcase-inner">
+        <div class="h3c-section-head">
+            <h2 class="h3c-section-title">Showcase</h2>
+            <p class="h3c-section-intro">Nine PrintTools. One extraordinary print.</p>
+        </div>
+        <div class="h3c-showcase-tiles">
+            <div class="h3c-showcase-tile">
+                <img class="h3c-showcase-tile-image" alt="Floral Frame printed with CMYKW color mixing on the Bambu Lab H3C" src="{{media url='catalog/products/showcase-floral-frame.jpg'}}" loading="lazy">
+                <div class="h3c-showcase-tile-body">
+                    <h3 class="h3c-showcase-tile-title">Floral Frame</h3>
+                    <p class="h3c-showcase-tile-text">CMYKW Color Mixing</p>
+                </div>
+            </div>
+            <div class="h3c-showcase-tile">
+                <img class="h3c-showcase-tile-image" alt="SVEINS Ridgeline Gather Bag printed in multi-color TPU on the Bambu Lab H3C" src="{{media url='catalog/products/showcase-sveins-bag.jpg'}}" loading="lazy">
+                <div class="h3c-showcase-tile-body">
+                    <h3 class="h3c-showcase-tile-title">SVEINS Ridgeline Gather Bag</h3>
+                    <p class="h3c-showcase-tile-text">Multi-color TPU</p>
+                </div>
+            </div>
+            <div class="h3c-showcase-tile">
+                <img class="h3c-showcase-tile-image" alt="BounceBerry X Trainer printed in multi-material flexible filament on the Bambu Lab H3C" src="{{media url='catalog/products/showcase-bounceberry-trainer.jpg'}}" loading="lazy">
+                <div class="h3c-showcase-tile-body">
+                    <h3 class="h3c-showcase-tile-title">BounceBerry X Trainer</h3>
+                    <p class="h3c-showcase-tile-text">Multi-material Flexible</p>
+                </div>
+            </div>
+            <div class="h3c-showcase-tile">
+                <img class="h3c-showcase-tile-image" alt="Hinge Lamp with a multi-material damper hinge printed on the Bambu Lab H3C" src="{{media url='catalog/products/showcase-hinge-lamp.jpg'}}" loading="lazy">
+                <div class="h3c-showcase-tile-body">
+                    <h3 class="h3c-showcase-tile-title">Hinge Lamp</h3>
+                    <p class="h3c-showcase-tile-text">Multi-Material Damper Hinge</p>
+                </div>
+            </div>
+            <div class="h3c-showcase-tile">
+                <img class="h3c-showcase-tile-image" alt="Maker Watch printed with mixed nozzle sizes on the Bambu Lab H3C" src="{{media url='catalog/products/showcase-maker-watch.jpg'}}" loading="lazy">
+                <div class="h3c-showcase-tile-body">
+                    <h3 class="h3c-showcase-tile-title">Maker Watch</h3>
+                    <p class="h3c-showcase-tile-text">Mixed Nozzle Sizes</p>
+                </div>
+            </div>
+            <div class="h3c-showcase-tile">
+                <img class="h3c-showcase-tile-image" alt="FROSTSPINE Dragon Bust with a print-in-place spine printed on the Bambu Lab H3C" src="{{media url='catalog/products/showcase-frostspine-dragon.jpg'}}" loading="lazy">
+                <div class="h3c-showcase-tile-body">
+                    <h3 class="h3c-showcase-tile-title">FROSTSPINE Dragon Bust</h3>
+                    <p class="h3c-showcase-tile-text">Print-in-Place Spine</p>
+                </div>
+            </div>
+            <div class="h3c-showcase-tile">
+                <img class="h3c-showcase-tile-image" alt="Mecha Hammerhead Shark with a printed reduction gear set, printed on the Bambu Lab H3C" src="{{media url='catalog/products/showcase-hammerhead-shark.jpg'}}" loading="lazy">
+                <div class="h3c-showcase-tile-body">
+                    <h3 class="h3c-showcase-tile-title">Mecha Hammerhead Shark</h3>
+                    <p class="h3c-showcase-tile-text">Printed Reduction Gear Set</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="h3c-box-contents" id="whats-in-the-box">
+    <div class="h3c-container h3c-box-contents-inner">
+        <h2 class="h3c-box-contents-title">What's in the Box</h2>
+        <div class="h3c-box-table">
+            <div class="h3c-box-row"><div class="h3c-box-item">Bambu Lab H3C</div><div class="h3c-box-qty">✓</div></div>
+            <div class="h3c-box-row"><div class="h3c-box-item">Bambu Lab AMS 3H</div><div class="h3c-box-qty">✓</div></div>
+            <div class="h3c-box-row"><div class="h3c-box-item">Printer Power Cord</div><div class="h3c-box-qty">✓</div></div>
+            <div class="h3c-box-row"><div class="h3c-box-item">Dryer Module Power Cord</div><div class="h3c-box-qty">✓</div></div>
+            <div class="h3c-box-row"><div class="h3c-box-item">Bambu Bus Cable 6-pin</div><div class="h3c-box-qty">✓</div></div>
+            <div class="h3c-box-row"><div class="h3c-box-item">Textured PEI Build Plate</div><div class="h3c-box-qty">✓</div></div>
+            <div class="h3c-box-row"><div class="h3c-box-item">0.4mm PrintTool</div><div class="h3c-box-qty">8</div></div>
+            <div class="h3c-box-row"><div class="h3c-box-item">0.4mm PrintTool (for 2.85mm filament)</div><div class="h3c-box-qty">1</div></div>
+            <div class="h3c-box-row"><div class="h3c-box-item">Accessories Box</div><div class="h3c-box-qty">✓</div></div>
+        </div>
+    </div>
+</section>
+
+<section class="h3c-materials" id="materials">
+    <div class="h3c-container h3c-materials-inner">
+        <div class="h3c-section-head">
+            <h2 class="h3c-section-title">Materials</h2>
+            <p class="h3c-section-intro">Compatible materials sold by Dynamism.</p>
+        </div>
+        <div class="h3c-material-cards">
+            <div class="h3c-material-card">
+                <img class="h3c-material-card-image" alt="Bambu Lab PLA Palette CMYKW filament set in cyan, magenta, yellow, black and white" src="{{media url='catalog/products/material-pla-palette-cmykww.jpg'}}" loading="lazy">
+                <h3 class="h3c-material-card-name">Bambu PLA Palette CMYKW</h3>
+                <p class="h3c-material-card-use">Best for: CMYKW color mixing</p>
+                <p class="h3c-material-card-price">$76.99</p>
+                <a class="h3c-material-card-button" href="/bambu-lab/bambu-pla-palette-cmykw.html">View product details</a>
+            </div>
+            <div class="h3c-material-card">
+                <img class="h3c-material-card-image" alt="Bambu Lab TPU 75A 2.85 mm flexible filament spool in Black" src="{{media url='catalog/products/tpu-black1.jpg'}}" loading="lazy">
+                <h3 class="h3c-material-card-name">Bambu Lab TPU 75A (2.85mm)</h3>
+                <p class="h3c-material-card-use">Best for: the 2.85 mm PrintTool</p>
+                <p class="h3c-material-card-price">$47.99</p>
+                <a class="h3c-material-card-button" href="/bambu-lab/bambu-lab-tpu-75a-2-85mm-black.html">View product details</a>
+            </div>
+            <div class="h3c-material-card">
+                <img class="h3c-material-card-image" alt="Bambu Lab PLA Basic filament spool in white" src="{{media url='catalog/products/material-pla-basic.jpg'}}" loading="lazy">
+                <h3 class="h3c-material-card-name">Bambu PLA Basic</h3>
+                <p class="h3c-material-card-use">Best for: everyday prints and prototypes</p>
+                <p class="h3c-material-card-price">$29.99</p>
+                <a class="h3c-material-card-button" href="/bambu-lab/bambu-lab-pla-basic.html">View product details</a>
+            </div>
+            <div class="h3c-material-card">
+                <img class="h3c-material-card-image" alt="Bambu Lab PLA Matte filament spool in white" src="{{media url='catalog/products/material-pla-matte.jpg'}}" loading="lazy">
+                <h3 class="h3c-material-card-name">Bambu PLA Matte</h3>
+                <p class="h3c-material-card-use">Best for: smooth, low-shine finishes</p>
+                <p class="h3c-material-card-price">$29.99</p>
+                <a class="h3c-material-card-button" href="/bambu-lab/bambu-lab-pla-matte.html">View product details</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="h3c-specs" id="specifications">
+    <div class="h3c-container h3c-specs-inner">
+        <div class="h3c-section-head">
+            <h2 class="h3c-section-title">Specifications</h2>
+            <p class="h3c-section-intro">Bambu Lab H3C and AMS 3H technical specifications, as published by Bambu Lab.</p>
+        </div>
+        <div class="h3c-specs-table">
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Bambu Lab H3C - Technical Specifications</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Printing Technology</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Type</div><div class="h3c-specs-value">Fused Filament Fabrication</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Body</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Build Volume (L * W * H)</div><div class="h3c-specs-value">330*320*325 mm³</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Enclosure Type</div><div class="h3c-specs-value">Enclosed</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Hotend Switching System</div><div class="h3c-specs-value">Bambu Lab SwapTek™ 9-Tool Switching</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Chassis</div><div class="h3c-specs-value">Steel</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Outer Frame</div><div class="h3c-specs-value">Plastic</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Dimensions and Weight</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Package Dimensions</div><div class="h3c-specs-value">600*630*700 mm</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Product Dimensions</div><div class="h3c-specs-value">493*571*587 mm</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Recommended Installation Space</div><div class="h3c-specs-value">593*1056*1306 mm</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Net Weight</div><div class="h3c-specs-value">36.28 kg (including the AMS 3H)</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Toolhead</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Extruder Gear</div><div class="h3c-specs-value">Hardened Steel</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Included Nozzle Material</div><div class="h3c-specs-value">Hardened Steel</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Max Nozzle Temperature</div><div class="h3c-specs-value">350 °C</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Included Nozzle Diameter</div><div class="h3c-specs-value">0.4 mm</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Supported Nozzle Diameter</div><div class="h3c-specs-value">0.2 mm, 0.4 mm, 0.6 mm, 0.8 mm</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Filament Cutter</div><div class="h3c-specs-value">Built into the PrintTool</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Expansion Options</div><div class="h3c-specs-value">Supports the CraftTool (CutTool, DrawTool, and more coming)</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Supported Filament Diameter</div><div class="h3c-specs-value">1.75 mm, 2.85 mm (Bypass feed only)</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Extruder Motor</div><div class="h3c-specs-value">Bambu Lab high-precision brushless servo motor with planetary gearbox</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Heatbed</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Build Plate Material</div><div class="h3c-specs-value">Flexible Steel Plate</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Included Build Plate Type</div><div class="h3c-specs-value">Textured PEI Plate</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Supported Build Plate Type</div><div class="h3c-specs-value">Textured PEI Plate, Cool Plate SuperTack, Engineering Plate</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Max Heatbed Temperature</div><div class="h3c-specs-value">120 °C</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Speed</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Max Speed of Toolhead</div><div class="h3c-specs-value">1,400 mm/s</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Max Acceleration of Toolhead</div><div class="h3c-specs-value">25,000 mm/s²</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Max Flow for Hotend</div><div class="h3c-specs-value">40 mm³/s (Test parameters: 250 mm round model with a single outer wall; Bambu Lab ABS; 280 °C printing temperature)</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Chamber Temperature Control</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Active Chamber Heating</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Max Temperature</div><div class="h3c-specs-value">65 °C</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Air Purification</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">HEPA Filter Grade</div><div class="h3c-specs-value">H11</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Activated Carbon Filter Type</div><div class="h3c-specs-value">Granulated Coconut Shell</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">VOC Filtration</div><div class="h3c-specs-value">Excellent</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Particulate Matter Filtration</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Cooling</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Part Cooling Fan</div><div class="h3c-specs-value">Closed Loop Control</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Hotend Cooling Fan</div><div class="h3c-specs-value">Closed Loop Control</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Main Control Board Fan</div><div class="h3c-specs-value">Closed Loop Control</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Chamber Heat Circulation Fan</div><div class="h3c-specs-value">Closed Loop Control</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Auxiliary Part Cooling Fan</div><div class="h3c-specs-value">Closed Loop Control</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Exhaust Fan</div><div class="h3c-specs-value">Closed Loop Control</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Filaments Supported</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">PLA, PETG, PCTG, TPU, EVA, PE, PP, PHA</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">PVA, BVOH, support filament</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Carbon/glass fiber reinforced: PLA, PETG</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">ABS, ASA, HIPS, PA, PAHT, PC, PET, PPA, PPS<br>Carbon/glass fiber reinforced: ABS, ASA, HIPS, PA, PAHT, PC, PET, PPA, PPS</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Filament Drying</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Sensor</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Live View Camera</div><div class="h3c-specs-value">Built-in; 1920*1080</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Toolhead Camera</div><div class="h3c-specs-value">Built-in; 1920*1080</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">BirdsEye Camera</div><div class="h3c-specs-value">Optional; 3264*2448</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Door Sensor</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Filament Run Out Sensor</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Nozzle Clumping Sensor</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Filament Odometry¹</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Power Loss Recovery</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Electrical Requirements²</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Voltage</div><div class="h3c-specs-value">High-voltage version: 200-240 VAC, 50/60 Hz<br>Low-voltage version: 100-120 VAC, 50/60 Hz</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Max Power³</div><div class="h3c-specs-value">High-voltage version: 2250 W @ 220 V<br>Low-voltage version: 1850 W @ 110 V</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Standby Power</div><div class="h3c-specs-value">Wi-Fi disconnected: 11.7–12.2 W<br>Wi-Fi connected: 12.2–12.7 W</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Steady-State Power</div><div class="h3c-specs-value">High-voltage version:<br>PLA (25°C): 240 W @ 220 V<br>PC (25°C): 540 W @ 220 V<br>Low-voltage version:<br>PLA (25°C): 240 W @ 110 V<br>PC (25°C): 540 W @ 110 V</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Low Power Mode⁴</div><div class="h3c-specs-value">1050 W</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Environmental Requirements</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Operating Temperature</div><div class="h3c-specs-value">10 °C - 30 °C</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Electronics</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Touchscreen</div><div class="h3c-specs-value">5-inch 854*480 touchscreen</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Storage</div><div class="h3c-specs-value">Built-in 64 GB EMMC and USB port</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Control Interfaces</div><div class="h3c-specs-value">Touchscreen, mobile App, PC App</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Motion Controller</div><div class="h3c-specs-value">Single-core Cortex-M4 and single-core Cortex-M7</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Application Processor</div><div class="h3c-specs-value">Quad-core ARM with dedicated NPU</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Software</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Slicer</div><div class="h3c-specs-value">Bambu Studio<br>Supports third-party slicers which export standard G-code, such as Super Slicer, PrusaSlicer and Cura, but certain advanced features may not be supported.</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Network Control</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Ethernet</div><div class="h3c-specs-value">Not available</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Wireless Network</div><div class="h3c-specs-value">Wi-Fi 6</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Network Kill Switch</div><div class="h3c-specs-value">Not available</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Removable Network Module</div><div class="h3c-specs-value">Not available</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">802.1X Network Access Control</div><div class="h3c-specs-value">Not available</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Wi-Fi</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Operating Frequency</div><div class="h3c-specs-value">2412 - 2472 MHz, 5150 - 5850 MHz (FCC/CE)<br>2400 - 2483.5 MHz, 5150 - 5850 MHz (SRRC)</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Wi-Fi Transmitter Power (EIRP)</div><div class="h3c-specs-value">2.4 GHz: &lt;23 dBm (FCC); &lt;20 dBm (CE/SRRC/MIC)<br>5 GHz Band1/2: &lt;23 dBm (FCC/CE/SRRC/MIC)<br>5 GHz Band3: &lt;30 dBm (CE); &lt;24 dBm (FCC)<br>5 GHz Band4: &lt;23 dBm (FCC/SRRC); &lt;14 dBm (CE)</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Wi-Fi Protocol</div><div class="h3c-specs-value">IEEE 802.11 a/b/g/n/ac/ax</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Bambu Lab AMS 3H - Technical Specifications</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Body</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Package Dimensions</div><div class="h3c-specs-value">550*615*500 mm</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Product Dimensions</div><div class="h3c-specs-value">480*562*460 mm</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Net Weight</div><div class="h3c-specs-value">9 kg</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Spool Capacity</div><div class="h3c-specs-value">9</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Housing</div><div class="h3c-specs-value">PC/ABS</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Printing</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Filaments Supported by the Feeding Funnel</div><div class="h3c-specs-value">PLA, PETG, PCTG, TPU for AMS, EVA, PE, PP, PHA, PVA, BVOH, support filament, ABS, ASA, HIPS, PC, PA, PET, PPS;<br>Carbon/glass fiber reinforced: PLA, PETG, PA, PET, PC, ABS, ASA, PPS</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Filaments Supported by the Bypass Feed</div><div class="h3c-specs-value">TPU</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Filaments Supported by the external spool</div><div class="h3c-specs-value">PLA, PETG, PCTG, TPU, EVA, PE, PP, PHA, PVA, BVOH, support filament, ABS, ASA, HIPS, PC, PA, PET, PPS;<br>Carbon/glass fiber reinforced: PLA, PETG, PA, PET, PC, ABS, ASA, PPA, PPS</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Supported Filament Diameter</div><div class="h3c-specs-value">1.75 mm, 2.85 mm (Bypass feed only)</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Supported Spool Dimension</div><div class="h3c-specs-value">Width: 50 mm - 68 mm<br>Diameter: 197 mm - 202 mm</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">RFID Identification</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Drying</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Max Drying Temperature</div><div class="h3c-specs-value">85 °C</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Drying Capacity</div><div class="h3c-specs-value">2</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Active Moisture Discharge</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Sealed Storage</div><div class="h3c-specs-value">Supported</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Temperature and Humidity Detection and Maintenance</div><div class="h3c-specs-value">Supported. Real-time temperature and humidity can be displayed on the screen, Bambu Studio, and Bambu Handy.</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Power</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Voltage</div><div class="h3c-specs-value">High-voltage version: 200-240 VAC, 50/60 Hz<br>Low-voltage version: 100-120 VAC, 50/60 Hz</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Max Power</div><div class="h3c-specs-value">High-voltage version: 200 W @ 220 V<br>Low-voltage version: 200 W @ 110 V</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">Steady-State Power</div><div class="h3c-specs-value">High-voltage version: 70 W @ 220 V<br>Low-voltage version: 70 W @ 110 V</div></div>
+            <div class="h3c-specs-row h3c-specs-row--group"><div class="h3c-specs-label">Notes</div><div class="h3c-specs-value"></div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">1)</div><div class="h3c-specs-value">For Bambu Lab filament, the initial weight can be read automatically through RFID or entered manually. For third-party filament, enter the initial weight manually.</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">2)</div><div class="h3c-specs-value">The printer's voltage specifications vary by sales region. Before use, please check the label next to the power socket on the printer to ensure the supplied voltage matches the indicated voltage.</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">3)</div><div class="h3c-specs-value">To quickly heat the heatbed to the required temperature, the printer will run at maximum power for about 3–5 minutes.</div></div>
+            <div class="h3c-specs-row"><div class="h3c-specs-label">4)</div><div class="h3c-specs-value">If the circuit has limited power capacity, you can enable Low Power Mode. After it is enabled, the total energy use remains unchanged, and the heatbed and chamber will heat up more slowly.</div></div>
+        </div>
+    </div>
+</section>
+
+<section class="h3c-faq" id="faq">
+    <div class="h3c-container h3c-faq-inner">
+        <div class="h3c-section-head">
+            <h2 class="h3c-section-title">FAQ</h2>
+            <p class="h3c-section-intro">Questions and answers from Bambu Lab's H3C FAQ, word for word.</p>
+        </div>
+        <div class="h3c-faq-list">
+            <details class="h3c-faq-item" open>
+                <summary class="h3c-faq-question"><span>What are the dimensions, weight, and maximum build volume of the H3C AMS Combo?</span><span class="h3c-faq-icon" aria-hidden="true"></span></summary>
+                <div class="h3c-faq-answer">
+                    <p>The H3C ships in packaging measuring 600 × 630 × 700 mm and weighing 36.8 kg; the AMS 3H ships in packaging measuring 550 × 615 × 500 mm and weighing 11.9 kg.</p>
+                    <p>Unpacked, the H3C measures 493 × 571 × 587 mm and the AMS 3H measures 480 × 562 × 460 mm. Assembled together, the combo stands 493 × 571 × 1016 mm, with a net weight of 36.28 kg including the AMS 3H.</p>
+                    <p>The maximum build volume is 330 × 320 × 325 mm.</p>
+                </div>
+            </details>
+
+            <details class="h3c-faq-item" open>
+                <summary class="h3c-faq-question"><span>How much clearance should I leave around the H3C AMS Combo?</span><span class="h3c-faq-icon" aria-hidden="true"></span></summary>
+                <div class="h3c-faq-answer">
+                    <p>Place the printer on the floor or on a low, stable surface, and leave at least 593 × 1056 × 1306 mm of working space.</p>
+                    <p>Front — 385 mm, so the front door can open fully.<br>Sides — 50 mm each, to remove the AMS side panels and perform basic maintenance.<br>Rear — 100 mm, to keep the power cable unbent and allow the exhaust and chamber cooling fans to work properly.<br>Top — 290 mm, so the AMS top lid can open fully.</p>
+                </div>
+            </details>
+
+            <details class="h3c-faq-item" open>
+                <summary class="h3c-faq-question"><span>How much space do I need when using the H3C AMS Combo with the Bambu Station L?</span><span class="h3c-faq-icon" aria-hidden="true"></span></summary>
+                <div class="h3c-faq-answer">
+                    <p>When the printer sits on the Station L, allow 593 × 1056 × 1900 mm.</p>
+                </div>
+            </details>
+
+            <details class="h3c-faq-item" open>
+                <summary class="h3c-faq-question"><span>Which accessories or filaments should I buy with the printer?</span><span class="h3c-faq-icon" aria-hidden="true"></span></summary>
+                <div class="h3c-faq-answer">
+                    <p>The H3C Combo already includes everything needed for full FDM 3D printing — the 2.85 mm PrintTool, a textured PEI plate, and more. If you only plan to 3D print, no additional accessories are required beyond filament.</p>
+                    <p>To expand the machine's capabilities:<br>For nine-color 1.75 mm printing with near-zero purge — add an extra 1.75 mm PrintTool.<br>For 2D crafting (cutting, drawing, debossing) — add the Crafting Upgrade Kit.<br>For cutting only — add the CutTool Fine-Blade Set and a cutting mat.<br>For drawing only — add the DrawTool Set and a cutting mat.<br>For smoother camera-based alignment during surface processing — add the BirdsEye camera.</p>
+                </div>
+            </details>
+
+            <details class="h3c-faq-item" open>
+                <summary class="h3c-faq-question"><span>Are the nozzles really hardened steel?</span><span class="h3c-faq-icon" aria-hidden="true"></span></summary>
+                <div class="h3c-faq-answer">
+                    <p>Yes. Every H3C nozzle — from 0.2 mm through 0.8 mm — is made from fully hardened steel, HRC 55+, built to withstand abrasive filaments such as carbon fiber, glass fiber, and other composites.</p>
+                </div>
+            </details>
+
+            <details class="h3c-faq-item" open>
+                <summary class="h3c-faq-question"><span>What's the difference between the 1.75 mm and 2.85 mm PrintTools?</span><span class="h3c-faq-icon" aria-hidden="true"></span></summary>
+                <div class="h3c-faq-answer">
+                    <p>▸ Base<br>The two bases are different and cannot be interchanged.<br>On the 1.75 mm PrintTool, the filament tube plugs into the top inlet, and the base has a PTFE tube release button — press down to pull the tube out.<br>On the 2.85 mm PrintTool, the filament tube is stowed in a side channel and the base has no release button. For 2.85 mm filament such as TPU, feed the filament straight into the top inlet without routing it through a tube. ⚠️ The tube still supports the toolhead cabling and must not be removed.</p>
+                    <p>▸ Hotend<br>The top inlet diameters differ. Always use the hotend that matches your filament diameter — the two are not interchangeable.</p>
+                    <p>▸ Cutter assembly<br>Blade and holder angles differ between the two, each designed to cut its corresponding filament diameter.</p>
+                </div>
+            </details>
+
+            <details class="h3c-faq-item" open>
+                <summary class="h3c-faq-question"><span>Which slot is the 2.85 mm PrintTool pre-installed in, and why?</span><span class="h3c-faq-icon" aria-hidden="true"></span></summary>
+                <div class="h3c-faq-answer">
+                    <p>It ships pre-installed in Slot No. 8.</p>
+                    <p>TPU absorbs moisture easily and often needs to be dried while printing, slot No.8 is the dryer slot. Slot No. 8 sits further in and is less convenient to access, so we install it at the factory to save you the trouble.</p>
+                </div>
+            </details>
+
+            <details class="h3c-faq-item" open>
+                <summary class="h3c-faq-question"><span>Can the 2.85 mm PrintTool only print TPU?</span><span class="h3c-faq-icon" aria-hidden="true"></span></summary>
+                <div class="h3c-faq-answer">
+                    <p>The 2.85 mm PrintTool (hotend) is for 2.85 mm flexible filaments only. Bambu Studio currently includes two presets: Bambu TPU 75A (2.85 mm) and Generic TPU (2.85 mm).</p>
+                </div>
+            </details>
+
+            <details class="h3c-faq-item" open>
+                <summary class="h3c-faq-question"><span>Right now the only 2.85 mm filament available is 75A TPU. Are more coming?</span><span class="h3c-faq-icon" aria-hidden="true"></span></summary>
+                <div class="h3c-faq-answer">
+                    <p>Yes — more 2.85 mm flexible materials are on the way. FlexFeed was built to handle a whole family of soft filaments, and we're expanding the lineup to unlock its full potential. Stay tuned.</p>
+                </div>
+            </details>
+
+            <details class="h3c-faq-item" open>
+                <summary class="h3c-faq-question"><span>Why does the AMS 3H only have 2 drying slots?</span><span class="h3c-faq-icon" aria-hidden="true"></span></summary>
+                <div class="h3c-faq-answer">
+                    <p>The AMS 3H dries two slots at a time — a balance between drying performance, safety, hardware cost, and everyday usability.</p>
+                    <p>If you need to dry several rolls, plan the order in advance: prioritize the filament you'll use next, or place filament that needs drying mid-print into the two drying slots.</p>
+                    <p>Why two:<br>Safety — Drying means long periods of high-temperature operation. More heating units would raise power draw and heat buildup inside the unit. Limiting simultaneous drying to two slots keeps operation stable and safe.<br>Engineering and cost — Supporting all nine slots simultaneously would significantly raise hardware cost, and make power distribution, temperature control, and heat management inside the AMS far more difficult.<br>Everyday needs — Based on customer feedback, two slots cover most day-to-day printing, including drying one or two rolls while a print is running.</p>
+                    <p>The dryer reaches a maximum of 85 °C, sufficient for engineering-grade materials including PA, PC, and carbon-fiber-filled materials.</p>
+                </div>
+            </details>
+        </div>
+    </div>
+</section>
+<!-- Starts every .pdp-slider above (CON-1191). Page-wide options: autoplay="0|1", delay="4500", pause_on_hover="0|1". -->
+{{block class="Magento\Framework\View\Element\Template" template="Magento_Catalog::product/view/pdp_sliders_dynamic.phtml" delay="5000"}}

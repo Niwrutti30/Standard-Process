@@ -1,0 +1,491 @@
+<section class="full-width-screen">
+  <div class="pvs-bg">
+    <div class="sp-container-wrapper">
+      <div class="pvs">
+        <input type="radio" name="pvslide" id="pvs1" checked class="pvs-radio"/>
+        <input type="radio" name="pvslide" id="pvs2" class="pvs-radio"/>
+        <input type="radio" name="pvslide" id="pvs3" class="pvs-radio"/>
+        <div class="pvs-track">
+          <!-- Vet Slide 1 : Mushroom Complex Bundle -->
+          <div class="pvs-slide pvs-mushroom">
+            <img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/57759/6afd90120b27c693826537-Mushroom-Complex-Bundle-slide-image.png" alt="Veterinary Mushroom Complex bottle with lion's mane and reishi mushrooms" fetchpriority="high" class="pvs-img"/>
+            <a href="/products/mushroom-complex-bundle" tabindex="-1" aria-hidden="true" class="pvs-slide-link">Link</a>
+            <div class="pvs-inner">
+              <div class="pvs-content-box">
+                <h2 class="pvs-title font-ivy-presto-headline">Buy 3 Mushroom Complex,
+                  <br/>Get 1 Free for Sampling
+                </h2>
+                <p class="pvs-copy">Contains Red Reishi, Lion’s Mane, and Turkey Tail mushrooms for targeted immune support for the feline and canine adaptive immune systems
+                </p>
+                <a href="/products/mushroom-complex-bundle" class="pvs-cta">Order Now</a>
+              </div>
+            </div>
+          </div>
+          <!-- Vet Slide 2 : Canine Immune System Support -->
+          <div class="pvs-slide pvs-canine">
+            <img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/57760/6afd9020ebbb2834437556-Canine-Immune-slider-image.png" alt="Canine Immune System Support bottles with a dog resting on a cushion" loading="lazy" class="pvs-img"/>
+            <a href="/products/canine-immune-system-support" tabindex="-1" aria-hidden="true" class="pvs-slide-link">Link</a>
+            <div class="pvs-inner">
+              <div class="pvs-content-box">
+                <h2 class="pvs-title font-ivy-presto-headline">Canine Immune System Support
+                </h2>
+                <p class="pvs-copy">Nutritional and biochemical support
+                  <br/>for a healthy immune system
+                </p>
+                <a href="/products/canine-immune-system-support" class="pvs-cta">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <!-- Vet Slide 3 : Feline Immune System Support -->
+          <div class="pvs-slide pvs-feline">
+            <img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/57761/6afd903c6a796463448863-Feline-Immune-slider-image.png" alt="Feline Immune System Support bottle with a cat resting on a cushion" loading="lazy" class="pvs-img"/>
+            <a href="/products/feline-immune-system-support" tabindex="-1" aria-hidden="true" class="pvs-slide-link">Link</a>
+            <div class="pvs-inner">
+              <div class="pvs-content-box">
+                <h2 class="pvs-title font-ivy-presto-headline">Feline Immune System Support
+                </h2>
+                <p class="pvs-copy">Nutritional and biochemical support
+                  <br/>for healthy immune cells and tissues
+                </p>
+                <a href="/products/feline-immune-system-support" class="pvs-cta">Learn More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Navigation Arrows -->
+        <label for="pvs3" aria-label="Previous slide" class="pvs-arrow pvs-prev pvs-p1"></label>
+        <label for="pvs2" aria-label="Next slide" class="pvs-arrow pvs-next pvs-n1"></label>
+        <label for="pvs1" aria-label="Previous slide" class="pvs-arrow pvs-prev pvs-p2"></label>
+        <label for="pvs3" aria-label="Next slide" class="pvs-arrow pvs-next pvs-n2"></label>
+        <label for="pvs2" aria-label="Previous slide" class="pvs-arrow pvs-prev pvs-p3"></label>
+        <label for="pvs1" aria-label="Next slide" class="pvs-arrow pvs-next pvs-n3"></label>
+        <!-- Navigation Dots -->
+        <nav class="pvs-dots">
+          <label for="pvs1" aria-label="Go to slide 1" class="pvs-dot"></label>
+          <label for="pvs2" aria-label="Go to slide 2" class="pvs-dot"></label>
+          <label for="pvs3" aria-label="Go to slide 3" class="pvs-dot"></label>
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+<style>.pvs-bg{
+  background-color:#F1EFE6;
+  padding:40px 20px 60px;
+  }
+  .pvs{
+    position:relative;
+    overflow:hidden;
+    width:100%;
+    max-width:1540px;
+    aspect-ratio:1540 / 300;
+    min-height:280px;
+    background:#F1EFE6;
+    border-radius:20px;
+    margin:0 auto;
+    box-sizing:border-box;
+    border:1px solid rgba(0, 87, 61, 0.22);
+    box-shadow:0 1px 2px rgba(0, 87, 61, 0.06), 0 10px 30px -12px rgba(0, 87, 61, 0.22);
+  }
+  .pvs *{
+    box-sizing:border-box;
+  }
+  .pvs-radio{
+    position:absolute;
+    width:1px;
+    height:1px;
+    opacity:0;
+  }
+  .pvs-track{
+    position:absolute;
+    inset:0;
+  }
+  .pvs-slide{
+    position:absolute;
+    inset:0;
+    z-index:0;
+    display:flex;
+    align-items:center;
+    opacity:0;
+    visibility:hidden;
+    transition:opacity 0.7s ease, visibility 0s 0.7s;
+  }
+  #pvs1:checked~.pvs-track .pvs-slide:nth-child(1), #pvs2:checked~.pvs-track .pvs-slide:nth-child(2), #pvs3:checked~.pvs-track .pvs-slide:nth-child(3){
+    opacity:1;
+    visibility:visible;
+    z-index:1;
+    transition:opacity 0.7s ease;
+  }
+  .pvs-img{
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    width:100%;
+    height:100%;
+    max-width:none;
+    object-fit:cover;
+    object-position:center;
+    display:block;
+  }
+  .pvs-slide-link{
+    position:absolute;
+    inset:0;
+    z-index:0;
+    font-size:0 !important;
+    line-height:0 !important;
+    color:transparent !important;
+    text-decoration:none !important;
+    overflow:hidden;
+  }
+  .pvs-inner{
+    width:100%;
+    height:100%;
+    display:flex;
+    align-items:center;
+    undefined:undefined;
+    padding:16px 0 52px;
+  }
+  .pvs-content-box{
+    position:relative;
+    z-index:1;
+    width:100%;
+  }
+  .pvs-title{
+    margin:0 0 10px;
+    color:#00573D;
+    line-height:1.08;
+    font-weight:400;
+    letter-spacing:-0.5px;
+    font-size:clamp(28px, 2.5vw, 38px);
+  }
+  .pvs-copy{
+    margin:0 0 18px !important;
+    color:#00573D;
+    line-height:1.35;
+    font-size:clamp(15px, 1.1vw, 17px);
+  }
+  .pvs-cta{
+    position:relative;
+    z-index:1;
+    display:inline-block;
+    padding:10px 34px;
+    border-radius:30px;
+    background:#C4572F;
+    color:#D7EE8C;
+    font-weight:700;
+    font-size:14px;
+    text-decoration:none;
+    white-space:nowrap;
+    transition:background 0.2s ease, color 0.2s ease;
+  }
+  .pvs-cta:hover{
+    background:#00573D;
+    color:#A0E870;
+  }
+  .pvs-cta:focus-visible{
+    background:#00573D;
+    color:#A0E870;
+  }
+  .pvs-mushroom .pvs-inner{
+    padding-left:44%;
+    padding-right:14%;
+  }
+  .pvs-mushroom .pvs-content-box{
+    max-width:560px;
+  }
+  .pvs-canine .pvs-inner{
+    padding-left:18%;
+    padding-right:32%;
+  }
+  .pvs-feline .pvs-inner{
+    padding-left:16%;
+    padding-right:34%;
+  }
+  .pvs-canine .pvs-content-box, .pvs-feline .pvs-content-box{
+    text-align:center;
+  }
+  .pvs-arrow{
+    position:absolute;
+    top:50%;
+    z-index:6;
+    display:none;
+    width:40px;
+    height:40px;
+    transform:translateY(-50%);
+    border:1px solid rgba(160, 232, 112, 0.55);
+    background:#00573D;
+    border-radius:4px;
+    box-shadow:0 2px 8px rgba(0, 0, 0, 0.18);
+    cursor:pointer;
+    touch-action:manipulation;
+    -webkit-tap-highlight-color:transparent;
+    transition:background 0.2s ease, border-color 0.2s ease;
+  }
+  #pvs1:checked~.pvs-p1, #pvs1:checked~.pvs-n1, #pvs2:checked~.pvs-p2, #pvs2:checked~.pvs-n2, #pvs3:checked~.pvs-p3, #pvs3:checked~.pvs-n3{
+    display:block;
+  }
+  .pvs-prev{
+    left:max(30px, calc(50% - 530px));
+  }
+  .pvs-next{
+    right:max(30px, calc(50% - 530px));
+  }
+  .pvs-arrow:before{
+    content:'';
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:8px;
+    height:8px;
+    border-top:2px solid #A0E870;
+    border-right:2px solid #A0E870;
+    transform:translate(-40%, -50%) rotate(-135deg);
+  }
+  .pvs-next:before{
+    transform:translate(-60%, -50%) rotate(45deg);
+  }
+  .pvs-arrow:hover{
+    background:#C4572F;
+    border-color:#C4572F;
+  }
+  .pvs-arrow:active{
+    background:#C4572F;
+    border-color:#C4572F;
+  }
+  .pvs-arrow:hover:before, .pvs-arrow:active:before{
+    border-color:#fff;
+  }
+  .pvs-dots{
+    position:absolute;
+    left:44%;
+    bottom:24px;
+    z-index:5;
+    display:flex;
+    gap:7px;
+    pointer-events:none;
+  }
+  .pvs-dot{
+    position:relative;
+    width:28px;
+    height:2px;
+    background:rgba(1, 87, 61, 0.35);
+    cursor:pointer;
+    pointer-events:auto;
+    touch-action:manipulation;
+    -webkit-tap-highlight-color:transparent;
+    transition:background 0.25s ease;
+    border-radius:2px;
+  }
+  .pvs-dot:before{
+    content:'';
+    position:absolute;
+    left:0;
+    right:0;
+    top:-12px;
+    bottom:-12px;
+  }
+  .pvs-dot:hover{
+    background:rgba(1, 87, 61, 0.7);
+  }
+  #pvs1:checked~.pvs-dots :nth-child(1), #pvs2:checked~.pvs-dots :nth-child(2), #pvs3:checked~.pvs-dots :nth-child(3){
+    background:#01573D;
+  }
+  #pvs1:focus-visible~.pvs-dots :nth-child(1), #pvs2:focus-visible~.pvs-dots :nth-child(2), #pvs3:focus-visible~.pvs-dots :nth-child(3){
+    outline:2px solid #01573D;
+    outline-offset:4px;
+  }
+  #pvs2:checked~.pvs-dots{
+    left:calc(18% + 25% - 52px);
+  }
+  #pvs3:checked~.pvs-dots{
+    left:calc(16% + 25% - 52px);
+  }
+  .pvs-canine .pvs-img, .pvs-feline .pvs-img{
+    object-position:0% 50%;
+  }
+  @media (prefers-reduced-motion: reduce){
+    .pvs-slide{
+      transition:none;
+    }
+  }
+  @media (min-width: 901px) and (max-width: 1200px){
+    .pvs{
+      aspect-ratio:auto;
+      height:280px;
+      min-height:0;
+    }
+    .pvs-title{
+      font-size:28px;
+      margin-bottom:10px;
+    }
+    .pvs-copy{
+      font-size:15px;
+      line-height:1.4;
+      margin-bottom:18px !important;
+    }
+    .pvs-copy br{
+      display:none;
+    }
+    .pvs-prev{
+      left:24px;
+    }
+    .pvs-next{
+      right:24px;
+    }
+    .pvs-mushroom .pvs-img{
+      object-position:30% 50%;
+    }
+    .pvs-mushroom .pvs-inner{
+      padding:16px 80px 52px calc(32% + 170px);
+    }
+    .pvs-mushroom .pvs-content-box{
+      max-width:480px;
+    }
+    .pvs-canine .pvs-img, .pvs-feline .pvs-img{
+      object-position:0% 50%;
+    }
+    .pvs-canine .pvs-inner{
+      padding:16px max(80px, calc(100% - 870px)) 52px 340px;
+    }
+    .pvs-feline .pvs-inner{
+      padding:16px max(80px, calc(100% - 880px)) 52px 280px;
+    }
+    .pvs-canine .pvs-content-box, .pvs-feline .pvs-content-box{
+      max-width:480px;
+      text-align:left;
+    }
+    .pvs-dots, #pvs1:checked~.pvs-dots{
+      left:calc(32% + 170px);
+    }
+    #pvs2:checked~.pvs-dots{
+      left:340px;
+    }
+    #pvs3:checked~.pvs-dots{
+      left:280px;
+    }
+  }
+  @media (max-width: 900px){
+    .pvs{
+      aspect-ratio:auto;
+      height:auto;
+      min-height:320px;
+    }
+    .pvs-slide::after{
+      content:'';
+      position:absolute;
+      inset:0;
+      background:rgba(0, 0, 0, 0.45);
+      z-index:-1;
+      pointer-events:none;
+    }
+    .pvs-mushroom .pvs-img{
+      object-position:0% 50%;
+    }
+    .pvs-canine .pvs-img{
+      object-position:90% 50%;
+    }
+    .pvs-feline .pvs-img{
+      object-position:85% 50%;
+    }
+    .pvs-inner, .pvs-mushroom .pvs-inner, .pvs-canine .pvs-inner, .pvs-feline .pvs-inner{
+      padding:28px 24px 45px;
+      justify-content:flex-start;
+    }
+    .pvs-content-box, .pvs-mushroom .pvs-content-box, .pvs-canine .pvs-content-box, .pvs-feline .pvs-content-box{
+      max-width:460px;
+      text-align:left;
+    }
+    .pvs-title{
+      font-size:28px;
+      color:#A0E870;
+    }
+    .pvs-title br, .pvs-copy br{
+      display:none;
+    }
+    .pvs-copy{
+      font-size:15px;
+      color:#fff;
+    }
+    .pvs-dots, #pvs1:checked~.pvs-dots, #pvs2:checked~.pvs-dots, #pvs3:checked~.pvs-dots{
+      left:auto;
+      right:24px;
+      bottom:37px;
+    }
+    .pvs-dot{
+      background:rgba(244, 243, 236, 0.4);
+    }
+    .pvs-dot:hover{
+      background:rgba(244, 243, 236, 0.75);
+    }
+    #pvs1:checked~.pvs-dots :nth-child(1), #pvs2:checked~.pvs-dots :nth-child(2), #pvs3:checked~.pvs-dots :nth-child(3){
+      background:#A0E870;
+    }
+    .pvs-arrow{
+      top:auto;
+      bottom:18px;
+      transform:none;
+    }
+    .pvs-prev{
+      left:24px;
+      right:auto;
+    }
+    .pvs-next{
+      left:72px;
+      right:auto;
+    }
+  }
+  @media (max-width: 600px){
+    .pvs-bg{
+      padding:25px 12px 40px;
+    }
+    .pvs{
+      min-height:360px;
+      border-radius:12px;
+    }
+    .pvs-inner, .pvs-mushroom .pvs-inner, .pvs-canine .pvs-inner, .pvs-feline .pvs-inner{
+      padding:20px 20px 20px;
+    }
+    .pvs-title{
+      font-size:24px;
+      margin-bottom:14px;
+    }
+    .pvs-copy{
+      font-size:14px;
+      line-height:1.6;
+      margin-bottom:22px !important;
+    }
+    .pvs-cta{
+      padding:10px 28px;
+    }
+    .pvs-dots, #pvs1:checked~.pvs-dots, #pvs2:checked~.pvs-dots, #pvs3:checked~.pvs-dots{
+      right:20px;
+      bottom:33px;
+    }
+    .pvs-dot{
+      width:25px;
+    }
+    .pvs-arrow{
+      width:36px;
+      height:36px;
+      bottom:16px;
+    }
+    .pvs-prev{
+      left:20px;
+    }
+    .pvs-next{
+      left:64px;
+    }
+  }
+  @media (max-width: 400px){
+    .pvs{
+      min-height:360px;
+    }
+    .pvs-title{
+      font-size:22px;
+    }
+    .pvs-inner, .pvs-mushroom .pvs-inner, .pvs-canine .pvs-inner, .pvs-feline .pvs-inner{
+      padding-left:16px;
+      padding-right:16px;
+    }
+  }
+</style>

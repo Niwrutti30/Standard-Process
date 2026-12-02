@@ -1,0 +1,293 @@
+<section class="full-width-screen">
+  <div class="evs-bg-beige evs-bg">
+    <div class="sp-container-wrapper">
+      <h2 class="evs-section-title font-ivy-presto-headline">Upcoming educational events
+      </h2>
+      <div class="evs">
+        <input type="radio" name="evslide" id="evs1" checked class="evs-radio"/>
+        <!-- Add more slides: <input type="radio" name="evslide" id="evs2" class="evs-radio"/> -->
+        <div class="evs-track">
+          <!-- Vet Slide 1 -->
+          <div class="evs-slide">
+            <img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/55956/6ad8874f519cc659293516-LN07337-27-Vet-Virtual-SP2x.png" alt="" fetchpriority="high" class="evs-img"/>
+            <div class="evs-inner">
+              <div class="evs-content">
+                <p class="evs-eyebrow">Veterinary
+                </p>
+                <h2 class="evs-title font-ivy-presto-headline">The Longevity Playbook:
+                </h2>
+                <p class="evs-title-sub">Science, Strategy, and Solutions
+                </p>
+                <a href="https://web.cvent.com/event/52a88e25-3eb7-4ee2-920a-820c3427b63c/register" target="_blank" class="evs-cta">Register Today!</a>
+                <p class="evs-note">^This program is pending RACE approval for 4 hours of continuing education credit in jurisdictions that recognize RACE for approval for veterinarians and credentialed veterinary technicians.
+                </p>
+                <img src="/media/cache/attachment/filter/wysiwyg_original/87ce74c18aefc3f765aae166bfe23016/55957/6ad887622d402380828364-vet-sliderCE.png" alt="4 CE Credits^" class="evs-badge"/>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--
+When more slides are added, add arrows + dots here (same pattern as slider.html):
+<label for="evs2" aria-label="Next slide" class="evs-arrow evs-next evs-n1"></label> ...
+<nav class="evs-dots"><label for="evs1" aria-label="Go to slide 1" class="evs-dot"></label> ...</nav>
+-->
+      </div>
+    </div>
+  </div>
+</section>
+<style>.evs-bg-beige{
+  background-color:#F7F6F0;
+  padding:40px 20px 60px;
+  }
+  .evs-bg-beige.evs-bg{
+    background-color:#f1efe6;
+  }
+  .evs-section-title{
+    text-align:center;
+    color:#00573D;
+    font-weight:400;
+    margin:0 0 clamp(24px, 3vw, 36px) 0;
+    letter-spacing:-0.3px;
+    font-size:39px;
+  }
+  .evs{
+    position:relative;
+    overflow:hidden;
+    width:100%;
+    max-width:1540px;
+    aspect-ratio:1388 / 288;
+    min-height:340px;
+    background:#9BD25A;
+    border-radius:20px;
+    margin:0 auto;
+  }
+  .evs *{
+    box-sizing:border-box;
+  }
+  .evs-radio{
+    position:absolute;
+    width:1px;
+    height:1px;
+    opacity:0;
+  }
+  .evs-track{
+    position:relative;
+    display:grid;
+    height:100%;
+    min-height:inherit;
+  }
+  .evs-slide{
+    position:relative;
+    grid-area:1 / 1;
+    min-height:inherit;
+    display:flex;
+    align-items:center;
+    opacity:0;
+    visibility:hidden;
+    transition:opacity 0.7s ease, visibility 0s 0.7s;
+  }
+  #evs1:checked~.evs-track .evs-slide:nth-child(1), #evs2:checked~.evs-track .evs-slide:nth-child(2), #evs3:checked~.evs-track .evs-slide:nth-child(3), #evs4:checked~.evs-track .evs-slide:nth-child(4){
+    opacity:1;
+    visibility:visible;
+    z-index:1;
+    transition:opacity 0.7s ease;
+  }
+  .evs-img{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+  }
+  .evs-inner{
+    position:relative;
+    z-index:2;
+    width:100%;
+    max-width:800px;
+    margin:0 auto;
+    padding:30px 20px 10px 20px;
+  }
+  .evs-content{
+    position:relative;
+    display:inline-block;
+    max-width:480px;
+  }
+  .evs-eyebrow{
+    margin:0 0 0px !important;
+    color:#C4512F;
+    font-size:28px;
+    font-weight:800;
+    line-height:1.1;
+    letter-spacing:0;
+  }
+  .evs-title{
+    margin:0 0 8px;
+    color:#00573D;
+    font-size:44px;
+    font-weight:400;
+    line-height:1.15;
+    letter-spacing:0;
+  }
+  .evs-title-sub{
+    margin:0 0 20px !important;
+    color:#00573D;
+    font-size:30px;
+    font-weight:700;
+    line-height:1.25;
+    letter-spacing:0.2px;
+  }
+  .evs-cta{
+    display:inline-block;
+    padding:9px 20px;
+    letter-spacing:0.3px;
+    border-radius:30px;
+    background:#00573D;
+    color:#A0E870;
+    font-weight:700;
+    font-size:14px;
+    text-decoration:none;
+    transition:background 0.2s ease, color 0.2s ease;
+    box-shadow:none;
+  }
+  .evs-cta:hover{
+    background:#A0E870;
+    color:#00573D;
+  }
+  .evs-cta:focus-visible{
+    background:#A0E870;
+    color:#00573D;
+  }
+  .evs-note{
+    margin:18px 0 0 !important;
+    max-width:455px;
+    color:#00573D;
+    font-size:10px;
+    line-height:1.5;
+    letter-spacing:0.2px;
+  }
+  .evs-badge{
+    position:absolute;
+    top:-20px;
+    left:calc(100% + 140px);
+    width:78px;
+    height:78px;
+    display:block;
+  }
+  @media (prefers-reduced-motion: reduce){
+    .evs-slide{
+      transition:none;
+    }
+  }
+  @media (max-width: 1200px){
+    .evs-inner{
+      max-width:100%;
+      padding-left:85px;
+      padding-right:85px;
+    }
+  }
+  @media (max-width: 900px){
+    .evs{
+      aspect-ratio:auto;
+      min-height:320px;
+    }
+    .evs-eyebrow{
+      font-size:26px;
+    }
+    .evs-inner{
+      padding:32px 24px;
+    }
+    .evs-content{
+      max-width:100%;
+      padding-right:100px;
+    }
+    .evs-badge{
+      top:0;
+      left:auto;
+      right:0;
+      width:76px;
+      height:76px;
+    }
+    .evs-title{
+      font-size:36px;
+    }
+    .evs-title-sub{
+      font-size:22px;
+    }
+  }
+  @media (max-width: 600px){
+    .evs-bg-beige{
+      padding:25px 12px 40px;
+    }
+    .evs{
+      min-height:290px;
+      border-radius:12px;
+    }
+    .evs-inner{
+      padding:24px 20px 28px;
+    }
+    .evs-content{
+      display:flex;
+      flex-direction:column;
+      align-items:flex-start;
+      padding-right:0;
+    }
+    .evs-badge{
+      width:64px;
+      height:64px;
+      margin:0 0 14px;
+      order:-1;
+    }
+    .evs-eyebrow{
+      font-size:22px;
+    }
+    .evs-title{
+      font-size:28px;
+    }
+    .evs-title-sub{
+      font-size:18px;
+      margin-bottom:18px !important;
+    }
+    .evs-cta{
+      font-size:14px;
+    }
+    .evs-note{
+      font-size:10px;
+      max-width:100%;
+    }
+    .evs-img{
+      object-position:30%;
+    }
+  }
+  @media (max-width: 480px){
+    .evs-badge{
+      top:-15px;
+    }
+  }
+  @media (max-width: 425px){
+    .evs-title{
+      font-size:24px;
+    }
+  }
+  @media (max-width: 400px){
+    .evs-title{
+      font-size:24px;
+    }
+    .evs-title-sub{
+      font-size:16px;
+    }
+    .evs-inner{
+      padding-left:16px;
+      padding-right:16px;
+    }
+  }
+  @media (max-width: 360px){
+    .evs-badge{
+      width:54px;
+      height:54px;
+    }
+    .evs-title-sub{
+      margin-bottom:10px !important;
+    }
+  }
+</style>
